@@ -9,7 +9,7 @@
 * Thanh Samdara Thach 
 * Johnny Quach
 
-## Link: 
+## Link: https://github.com/Hinduino/CareerConnect  
 
 ## Objective
 
