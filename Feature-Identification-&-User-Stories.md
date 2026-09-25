@@ -1,0 +1,1 @@
+AI-generated and Team-generated user stories are clearly separated in accordance with project requirements.   
