@@ -1,0 +1,1 @@
+Individual PDF reports detailing task IDs, prompts, generated outputs, validation steps, decisions, and reflections are located in the repository under /AI_Log/[Team_Member_Name].
