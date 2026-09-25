@@ -1,0 +1,1 @@
+We should have example of user stories here.
