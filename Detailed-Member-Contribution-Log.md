@@ -36,12 +36,23 @@
 * Administration:
 
 ### Thanh Samdara Thach:
-* Tasks Completed: 
-  * xyz 
-  * xyz
-* Code Delivered: 
-* Peer Review & QA: 
-* Administration:
+Team Member: Thanh Thach
+Tasks Completed:
+I was in charge of managing the team’s Jira board and creating the stories and tasks for Sprint 1.
+I helped organize the stories by setting their priorities, deadlines, and keeping track of their progress.
+I worked on SCRUM-23 – Implementation of Resume, which was my main development task for the sprint.
+Peer Review & Collaboration:
+I reviewed and approved the work completed for SCRUM-5, SCRUM-17, and SCRUM-19.
+During the reviews, I checked the code to see if anything needed to be refactored or cleaned up.
+I also checked for unnecessary imports and made sure the code was clear and followed the project structure.
+When needed, I left comments and suggestions before approving the pull request.
+Meetings & Administration:
+I attended the team meetings and participated in discussions about the sprint and our progress.
+I kept the Jira board organized and updated throughout the sprint.
+I also helped organize how the team handles pull requests and code reviews.
+I uploaded my personal AI Usage Log to the repository.
+Capacity
+Worked for 21h/week
 
 ### Johnny Quach:
 * Tasks Completed: 
