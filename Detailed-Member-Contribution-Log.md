@@ -18,6 +18,7 @@
 * Meetings & Administration:
   * Attended all scheduled team meetings.
   * Resolved SCRUM-64 by creating a personal AI log subdirectory and uploading the personal AI Usage Log PDF to the repository.
+* Capacity: Worked for 15h/week
 
 ### Samuel Charchar:
 * Tasks Completed: 
