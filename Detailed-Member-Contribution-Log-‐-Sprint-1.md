@@ -98,8 +98,17 @@ Capacity
 
 ### Team Member: Johnny Quach:
 * Tasks Completed: 
-  * xyz 
-  * xyz
-* Code Delivered: 
-* Peer Review & QA: 
-* Administration:
+  * SCRUM-68: Created own subdirectory and inserted the document containing AI usage logs 
+  * Pipeline: Defined the sequence to follow for testing code
+  * AI Usage Log Template: Created a template for other team members to follow
+* Peer Review & Collaboration: 
+  * SCRUM-18 – Implement .gitignore: Reviewed (SCRUM-86) 
+  * Helped a team member for a merging issue (Pull request #11)
+  * Reviewed and approved Pull request #18
+  * Reviewed and approved Pull request #17 
+  * Reviewed and approved Pull request #2
+  * Reviewed and approved Pull request #1
+
+* Meetings & Administration: 
+  * Participated in one of the two meeting minutes
+  * Posted personal AI Usage Log to the repository
