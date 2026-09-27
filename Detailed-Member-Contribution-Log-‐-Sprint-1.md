@@ -1,0 +1,82 @@
+## Here is the detailed member contribution log - Sprint 1:
+
+### Team Member: Hind Houfaidi
+
+* Tasks Completed:
+  * GitHub Setup & Initialization (SCRUM-35): Created and initialized the GitHub repository (SCRUM-50), added team members as collaborators (SCRUM-51), configured repository permissions and rules (SCRUM-52), and configured main branch protection and PR review requirements (SCRUM-53).
+  * User Registration & Authentication (SCRUM-19): Implemented login and sign-up functionality (SCRUM-20) using Node.js, Express, MongoDB/Mongoose, bcrypt password hashing, JWT authentication, input validation, database integration, and environment configuration. Also tested the authentication functionality (SCRUM-32) for successful and error cases.
+  * Git Ignore (SCRUM-18): Created and configured the project .gitignore (SCRUM-84) for the technologies used, including dependencies, environment files, system files, logs, coverage, and development-tool files.
+  * README & Project Documentation (SCRUM-54): Created and structured the README (SCRUM-104) and completed the project description/objective (SCRUM-41), problem definition (SCRUM-55), first draft of the proposed solution (SCRUM-56), team members (SCRUM-57), proposed features (SCRUM-58), and technologies (SCRUM-59).
+  * Team Process & Development Workflow (SCRUM-70): Defined the team branching strategy (SCRUM-72) and created the development workflow instructions (SCRUM-82) to support a consistent Jira and Git/GitHub development process.
+  * AI Usage Documentation (SCRUM-62): Created the AI Log directory structure and personal subdirectory (SCRUM-63) and documented Sprint 1 AI usage following the required format.
+
+* Peer Review & Collaboration:
+  * SCRUM-12 - Implement Server: Reviewed the server implementation (SCRUM-14) and tested it locally (SCRUM-31), checking server configuration, functionality, API setup, and integration.
+  * SCRUM-17 - Implement Database: Reviewed and tested the database implementation, checking the MongoDB/Mongoose setup, database connection, and backend integration.
+  * SCRUM-23 - Resume Upload and Management: Completed SCRUM-29 – DEV Review 1, reviewing the implementation and functionality and providing feedback on file validation and other improvements.
+  * During peer reviews, checked functionality, code structure, configuration, integration, code clarity, and provided comments or suggestions when needed.
+  * Participated in the team's two-reviewer PR approval and verification process, helping ensure changes were reviewed and ready before merging.
+
+* Meetings & Administration:
+  * Participated in Sprint 1 planning and team meetings, task organization, development coordination, and repository maintenance.
+  * Helped organize the team's Pull Request review process in Microsoft Teams, including review coordination and communication.
+  * Helped maintain traceability between Jira stories/tasks, GitHub branches, commits, pull requests, reviews, testing, and merges.
+  * Supported the team in following the established branching, development, review, testing, verification, and merge workflow throughout Sprint 1.
+
+### Kavya Patel:
+* Tasks Completed:
+  * List specific Jira tickets resolved: Resolved SCRUM-12 and SCRUM-13 by implementing the foundational Node.js/Express backend server, configuring API routing, error handling, and CORS middleware, and creating the mock POST '/api/register' endpoint and GET '/' health route, server.js, package.json, and package-lock.json via terminal commands to manage dependencies.
+  * List documentation authored if any: Authored SCRUM-70, SCRUM-71, SCRUM-80, SCRUM-81, and SCRUM-88 by creating Wiki pages, organizing documentation folders, writing the Team Process Definition (including workflows, Definition of Ready, and Definition of Done), and drafting the Team Capacity documentation.
+* Peer Review & Collaboration:
+  * Code reviews conducted: Resolved SCRUM-11 by conducting code reviews for frontend React components.
+  * Testing support: Resolved SCRUM-16 by debugging frontend-backend integration errors, locally testing the server, and resolving CORS policy blocks.
+* Meetings & Administration:
+  * Attended all scheduled team meetings.
+  * Resolved SCRUM-64 by creating a personal AI log subdirectory and uploading the personal AI Usage Log PDF to the repository.
+* Capacity: Worked for 15h/week
+
+### Samuel Charchar:
+* Tasks Completed: 
+  * xyz 
+  * xyz
+* Code Delivered: 
+* Peer Review & QA: 
+* Administration:
+
+### Nazila Hoche Abdi:
+* Tasks Completed: 
+  * xyz 
+  * xyz
+* Code Delivered: 
+* Peer Review & QA: 
+* Administration:
+
+### Thanh Samdara Thach:
+
+Tasks Completed:
+- I was in charge of managing the team’s Jira board and creating the stories and tasks for Sprint 1.
+- I helped organize the stories by setting their priorities, deadlines, and keeping track of their progress.
+- I worked on SCRUM-23 – Implementation of Resume, which was my main development task for the sprint.
+
+Peer Review & Collaboration:
+- I reviewed and approved the work completed for SCRUM-5, SCRUM-17, and SCRUM-19.
+- During the reviews, I checked the code to see if anything needed to be refactored or cleaned up.
+- I also checked for unnecessary imports and made sure the code was clear and followed the project structure.
+- When needed, I left comments and suggestions before approving the pull request.
+
+Meetings & Administration:
+- I attended the team meetings and participated in discussions about the sprint and our progress.
+- I kept the Jira board organized and updated throughout the sprint.
+- I also helped organize how the team handles pull requests and code reviews.
+- I uploaded my personal AI Usage Log to the repository.
+
+Capacity
+- Worked for 21h/week
+
+### Johnny Quach:
+* Tasks Completed: 
+  * xyz 
+  * xyz
+* Code Delivered: 
+* Peer Review & QA: 
+* Administration:
