@@ -1,7 +1,8 @@
 ## **1. General Workflow**
 The team employs an Agile methodology driven entirely by GitHub Projects, which serves as the central hub for both version control and sprint tracking. Task management is strictly organized using GitHub Issues, acting as the primary artifacts for defining user stories, technical tasks, and bug fixes. Each issue is categorized using custom labels (such as "User Story", "Task", or "High Priority") and assigned to specific team members to ensure clear ownership, visibility, and traceability across the entire sprint lifecycle.
 
-To maintain momentum and address project dependencies, prioritization is managed through the project board's column structure ("Not Started", "In Progress", "Completed") and designated priority tags. Urgent tasks and upcoming deliverables are governed by specific target completion dates using GitHub Milestones, effectively replacing traditional deadline folders. Communication is intentionally compartmentalized to avoid clutter: technical discussions, code feedback, and integration details are kept directly within GitHub Pull Requests and Issue threads, while broader strategic planning, team coordination, and official meeting minutes are managed through our dedicated Microsoft Teams channels.
+To maintain momentum and address project dependencies, prioritization is managed through the project board's column structure and designated priority tags. Urgent tasks and upcoming deliverables are governed by specific target completion dates using GitHub Milestones, effectively replacing traditional deadline folders. Communication is intentionally compartmentalized to avoid clutter: technical discussions, code feedback, and integration details are kept directly within GitHub Pull Requests and Issue threads, while broader strategic planning, team coordination, and official meeting minutes are managed through our dedicated Microsoft Teams channels.
+
 Maintaining a clean, readable version history is critical for our team's collaboration. Our commit standards dictate that every code push must be accompanied by a clear, descriptive, and atomic commit message outlining the specific changes made. Furthermore, developers are expected to reference the associated GitHub link directly in their commit summaries, ensuring a seamless, automated link between our living codebase and our project management board.
 
 ## **2. Branching Strategy**
@@ -25,7 +26,16 @@ The PR body must include a summary of the important changes made, a direct link 
 ### Approval Gates: 
 Before any PR can be merged by the designated merge team, it must receive exactly two approvals. All merge conflicts, requested changes, and comment threads must be fully resolved beforehand.
 
-## **4. Code Review Process**
+## 4. Automated Pipeline (Planned for Sprint 2):
+When a Pull Request is created, the code will go through a 4-stage automated pipeline to ensure quality and stability. At any stage, if the code does not respect the established standards or fails testing, it will not continue forward to subsequent stages.
+
+* Stage 1: Code quality & linting – The code is verified against structural and security standards. Any syntax errors, code formatting discrepancies, or security vulnerabilities are caught here before the code executes.
+* Stage 2: Unit testing – Each function, component, or UI utility logic is tested to guarantee it yields the desired output and that individual modules function properly.
+* Stage 3: API and integration testing – The communication between application components is tested, including authentication, database queries, and external APIs.
+* Stage 4: E2E Browser Testing – A browser environment is created to simulate user actions, ensuring the complete web app (UI, backend services, databases, and external APIs) works seamlessly end-to-end.
+
+
+## **5. Code Review Process**
 The code review process relies on peer collaboration and strict communication protocols within the dedicated PR review channel.
 
 ### Notification: 
@@ -49,14 +59,14 @@ All questions and feedback must be kept within the specific message thread of th
 ### Approval: 
 Once a reviewer approves the PR and verifies it is fully functional, they must react to the original channel message with a ✅ (green check mark) to signal completion.
 
-## **5. Definition of Ready (DoR)**
+## **6. Definition of Ready (DoR)**
 A user story is considered "Ready" for a developer to begin work when:
 * It is logged as a User Story in Jira with a clear title and description.
 * It is assigned to a specific sprint and team member.
 * If urgent, it is properly flagged within the "Deadline" folder.
 * The technical approach and acceptance criteria are understood by the assigned developer.
 
-## **6. Definition of Done (DoD)**
+## **7. Definition of Done (DoD)**
 A user story is considered "Done" and complete when:
 
 * The code is fully implemented and tested locally.
@@ -64,5 +74,7 @@ A user story is considered "Done" and complete when:
 * A PR is submitted using the exact naming and description conventions.
 * Two peer reviewers have reviewed the code, verified imports/cleanliness, and marked it approved (✅).
 * All PR comments and merge conflicts are resolved.
+* Verification Checkup: A final checkup is completed once testing and review are done, ensuring everything was covered and all pipeline tests pass.
 * One of the 3 designated merge managers successfully merges the PR into the main branch.
-* The corresponding Jira story status is updated to reflect its completion.
+* Final Status: The corresponding Jira story is moved to the final "Done" status, indicating the code is merged with a 100% passing pipeline.
+
