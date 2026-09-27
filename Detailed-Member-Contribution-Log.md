@@ -55,7 +55,7 @@ Meetings & Administration:
 - I uploaded my personal AI Usage Log to the repository.
 
 Capacity
-Worked for 21h/week
+- Worked for 21h/week
 
 ### Johnny Quach:
 * Tasks Completed: 
