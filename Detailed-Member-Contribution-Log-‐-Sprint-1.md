@@ -23,6 +23,9 @@
   * Helped maintain traceability between Jira stories/tasks, GitHub branches, commits, pull requests, reviews, testing, and merges.
   * Supported the team in following the established branching, development, review, testing, verification, and merge workflow throughout Sprint 1.
 
+* Capacity
+- Worked for 25h/week
+
 ### Team Member: Kavya Patel:
 * Tasks Completed:
   * List specific Jira tickets resolved: Resolved SCRUM-12 and SCRUM-13 by implementing the foundational Node.js/Express backend server, configuring API routing, error handling, and CORS middleware, and creating the mock POST '/api/register' endpoint and GET '/' health route, server.js, package.json, and package-lock.json via terminal commands to manage dependencies.
