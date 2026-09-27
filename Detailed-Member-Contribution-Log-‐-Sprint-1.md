@@ -39,12 +39,17 @@
 * Capacity: Worked for 15h/week
 
 ### Team Member: Samuel Charchar:
-List specific Jira tickets resolved: Resolved SCRUM-5 and SCRUM-89 by building the initial client-side front page using React and Vite. I also Extended the frontend to handle user authentication and profile management, built entirely on the frontend using React's useState.
+Development – Jira Tickets SCRUM-5 and SCRUM-89:
+Resolved SCRUM-5 and SCRUM-89 by developing the initial client-side front page using React and Vite. Extended the frontend to include user authentication and profile management features, implemented entirely on the client side using React's useState for state management.
 
+Code Reviews:
+Reviewed SCRUM-12 (Implement Server) and SCRUM-17 (Implement Database), checking that the code worked as intended and met the project's requirements. Looked for minor improvements, potential issues, and opportunities to improve code readability and overall quality where applicable.
 
-Code reviews: Reviewed SCRUM-12 (Implement server), SCRUM-17 (Implement Database) making sure the code worked properly, and looked for minor improvements when applicable.
-Testing support: Tested SCRUM-12 (Implement server) confirming that the server works well on my personal device.
-Meetings & Administration: Attended and participated in all sprint 1 meetings
+Testing Support:
+Tested SCRUM-12 (Implement Server) on my personal device to verify that the server was functioning properly and that its main features worked as expected in a local environment.
+
+Meetings and Administration:
+Attended and actively participated in all Sprint 1 meetings, contributing to team discussions, following project progress, and staying up to date with assigned tasks, development updates, and sprint objectives.
 
 Capacity: Worked for 15hours /week
 
