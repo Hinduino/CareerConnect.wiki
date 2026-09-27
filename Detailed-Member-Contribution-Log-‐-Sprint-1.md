@@ -47,25 +47,30 @@
 * Administration:
 
 ### Team Member: Nazila Hoche Abdi:
+
 Tasks Completed:
 Implemented the MongoDB database connection and initial data models (SCRUM-17), including User, Resume, JobPosting, and Application schemas.
 Set up the database queries folder structure with reusable query functions for Users, JobPostings, and Applications (SCRUM-25).
 Extracted the resume feature's inline database calls into a dedicated query file to match the team's established pattern (SCRUM-103).
 Verified new Sprint 1 functionality was correctly persisting to the database, including testing the full resume upload/download cycle end-to-end (SCRUM-87).
+
 Code Delivered:
 config/db.js, MongoDB connection setup
 models/User.js, Resume.js, JobPosting.js, Application.js (core data models)
 queries/userQueries.js, jobPostingQueries.js, applicationQueries.js (reusable database functions)
 queries/resumeQueries.js and the corresponding resumeRoutes.js refactor
 testDb.js,standalone script used to verify database connectivity and CRUD operations
+
 Peer Review & QA:
 Reviewed and approved the resume upload and management PR (SCRUM-23), including a full manual test of all CRUD operations (create, view, replace, delete) against the live database using authenticated API requests.
 Verified file integrity end-to-end by downloading a stored resume and confirming it matched the original file exactly.
-Flagged a security consideration around file-type validation during review, in line with an automated code review comment.
+
+
 Administration:
 Documented and maintained the team's Sprint 1 meeting minutes, including attendance, decisions made, and action items.
 Uploaded my personal AI Usage Log to the repository.
 Set up my individual AI_Log subdirectory following the team's required folder structure.
+
 Capacity:
 Worked for 15h/week
 
