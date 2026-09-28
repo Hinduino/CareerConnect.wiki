@@ -50,6 +50,7 @@ Tested SCRUM-12 (Implement Server) on my personal device to verify that the serv
 
 Meetings and Administration:
 Attended and actively participated in all Sprint 1 meetings, contributing to team discussions, following project progress, and staying up to date with assigned tasks, development updates, and sprint objectives.
+Posted personal AI Usage Log to the repository
 
 Capacity: Worked for 15hours /week
 
