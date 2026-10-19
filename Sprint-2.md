@@ -1,3 +1,0 @@
-- User contribution
-- Sprint 2: Summary
-- Meeting minutes
