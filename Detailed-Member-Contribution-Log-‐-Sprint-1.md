@@ -121,7 +121,8 @@ Capacity
   * Participated in one of the two meeting minutes
   * Posted personal AI Usage Log to the repository
 
-## Here is the detailed member contribution log - Sprint 1:
+
+## Here is the detailed member contribution log - Sprint 2:
 
 ### Team Member: Nazila Hoche Abdi
 
