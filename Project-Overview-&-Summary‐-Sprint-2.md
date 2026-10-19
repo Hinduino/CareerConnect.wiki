@@ -1,4 +1,4 @@
-## # Sprint 2 – Feature Summary
+# Sprint 2 – Feature Summary
 
 Sprint 2 focused on improving the main features of the job recruitment platform and introducing two new features: an automated pipeline and an AI chatbot. The goal was to enhance the user interface, connect the different parts of the application, and make sure the existing features worked properly with the database and server.
 
