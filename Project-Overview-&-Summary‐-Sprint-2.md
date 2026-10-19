@@ -146,6 +146,45 @@ Help users understand and navigate the platform.
 
 Connect the chatbot to the frontend and backend.
 
+
+## 7. Enhanced User Registration and Login Validation (UPDATED FEATURE - HIND)
+
+During Sprint 2, Hind worked on improving the registration and login system that was initially developed in Sprint 1. The goal was to make the authentication process more secure and easier to use. The interface was updated to separate the login and registration forms, while additional validation was added to both the frontend and backend. These improvements help prevent registration errors, provide clearer feedback to users, and ensure that account information is properly validated.
+
+
+
+
+
+Separate the Login and Sign Up modes within the authentication interface.
+
+
+
+Add a Confirm Password field during registration.
+
+
+
+Validate that passwords match on both the frontend and backend.
+
+
+
+Validate email formats and normalize email addresses by removing extra spaces and converting them to lowercase.
+
+
+
+Prevent users from registering multiple accounts with the same email address.
+
+
+
+Display clear success and error messages during registration and login.
+
+
+
+Automatically log users into their accounts after successful registration.
+
+
+
+Maintain compatibility with the existing authentication and user profile features.
+
 ## Sprint 2 – Overall Summary
 
 Sprint 2 was mainly dedicated to the improvement of the features developed in Sprint 1 and the addition of new features to the platform. The team worked on user profiles, job search, application tracking and recruiter management. We also made changes to the database, backend and user interface to improve the interaction between the different parts of the application.
