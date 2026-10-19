@@ -10,19 +10,19 @@ During Sprint 2, we continued improving the user profile and resume management s
 
 
 
-Allow job seekers to create, view, and edit their professional profiles.
+* Allow job seekers to create, view, and edit their professional profiles.
 
 
 
-Allow users to upload, replace, and manage their resumes.
+* Allow users to upload, replace, and manage their resumes.
 
 
 
-Display uploaded resumes and profile information.
+* Display uploaded resumes and profile information.
 
 
 
-Improve the user interface and fix database and server connections.
+* Improve the user interface and fix database and server connections.
 
 ## 2. Job Search and Job Listing Interface (KAVYA AND JOHNNY)
 
@@ -32,19 +32,19 @@ For this feature, we focused on improving how users search for and view availabl
 
 
 
-Display available job opportunities.
+* Display available job opportunities.
 
 
 
-Provide search and filtering based on keywords, location, or category.
+* Provide search and filtering based on keywords, location, or category.
 
 
 
-Allow users to view detailed job descriptions.
+* Allow users to view detailed job descriptions.
 
 
 
-Ensure job listings are properly connected to the database and server.
+* Ensure job listings are properly connected to the database and server.
 
 ## 3. Job Application Submission and Tracking (KAVYA AND NAZILA)
 
@@ -54,19 +54,19 @@ During Sprint 2, we continued developing the job application and tracking system
 
 
 
-Allow job seekers to apply for available job postings.
+* Allow job seekers to apply for available job postings.
 
 
 
-Track application status (Applied, Under Review, Interview, Offered, Rejected).
+* Track application status (Applied, Under Review, Interview, Offered, Rejected).
 
 
 
-Provide confirmation after successful application submission.
+* Provide confirmation after successful application submission.
 
 
 
-Allow users to view and manage their submitted applications.
+* Allow users to view and manage their submitted applications.
 
 ## 4. Recruiter Dashboard and Posting Management (THANH AND HIND)
 
@@ -76,19 +76,19 @@ Development of the recruiter dashboard started during Sprint 2 and will continue
 
 
 
-Allow recruiters to create, edit, and manage job postings.
+* Allow recruiters to create, edit, and manage job postings.
 
 
 
-Display applications received for each job posting.
+* Display applications received for each job posting.
 
 
 
-Allow recruiters to view applicant information and submitted resumes.
+* Allow recruiters to view applicant information and submitted resumes.
 
 
 
-Connect the recruiter dashboard to the backend and database.
+* Connect the recruiter dashboard to the backend and database.
 
 
 
@@ -102,19 +102,19 @@ During Sprint 2, we introduced a new feature focused on building an automated de
 
 
 
-Create an automated pipeline for the project.
+* Create an automated pipeline for the project.
 
 
 
-Automate the build and testing processes.
+* Automate the build and testing processes.
 
 
 
-Detect errors when new code is integrated.
+* Detect errors when new code is integrated.
 
 
 
-Improve code integration and reduce manual development tasks.
+* Improve code integration and reduce manual development tasks.
 
 
 
@@ -128,23 +128,23 @@ Another new feature introduced during Sprint 2 was the AI chatbot. The goal of t
 
 
 
-Integrate an AI chatbot into the application.
+* Integrate an AI chatbot into the application.
 
 
 
-Allow users to ask questions and receive automated responses.
+* Allow users to ask questions and receive automated responses.
 
 
 
-Provide assistance related to job searching and applications.
+* Provide assistance related to job searching and applications.
 
 
 
-Help users understand and navigate the platform.
+* Help users understand and navigate the platform.
 
 
 
-Connect the chatbot to the frontend and backend.
+* Connect the chatbot to the frontend and backend.
 
 
 ## 7. Enhanced User Registration and Login Validation (UPDATED FEATURE - HIND)
@@ -155,35 +155,35 @@ During Sprint 2, Hind worked on improving the registration and login system that
 
 
 
-Separate the Login and Sign Up modes within the authentication interface.
+* Separate the Login and Sign Up modes within the authentication interface.
 
 
 
-Add a Confirm Password field during registration.
+* Add a Confirm Password field during registration.
 
 
 
-Validate that passwords match on both the frontend and backend.
+* Validate that passwords match on both the frontend and backend.
 
 
 
-Validate email formats and normalize email addresses by removing extra spaces and converting them to lowercase.
+* Validate email formats and normalize email addresses by removing extra spaces and converting them to lowercase.
 
 
 
-Prevent users from registering multiple accounts with the same email address.
+* Prevent users from registering multiple accounts with the same email address.
 
 
 
-Display clear success and error messages during registration and login.
+* Display clear success and error messages during registration and login.
 
 
 
-Automatically log users into their accounts after successful registration.
+* Automatically log users into their accounts after successful registration.
 
 
 
-Maintain compatibility with the existing authentication and user profile features.
+* Maintain compatibility with the existing authentication and user profile features.
 
 ## Sprint 2 – Overall Summary
 
