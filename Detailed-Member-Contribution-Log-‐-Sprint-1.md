@@ -120,3 +120,24 @@ Capacity
 * Meetings & Administration: 
   * Participated in one of the two meeting minutes
   * Posted personal AI Usage Log to the repository
+
+## Here is the detailed member contribution log - Sprint 1:
+
+### Team Member: Nazila Hoche Abdi
+
+*Tasks Completed: Fixed the database issue by embedding each resume inside its User document instead of a separate resumes collection (SCRUM-158). Delivered the job application submission and tracking story (SCRUM-105) through its four subtasks: extended the Application model with the “Under Review” status, a status history, and a rule preventing duplicate applications (SCRUM-163); built the endpoints for applying to jobs, listing a job seeker’s applications, and letting the owning recruiter update an application’s status (SCRUM-164); connected the Apply button to the backend and added a submission confirmation (SCRUM-165); and built a My Applications page where job seekers see each application’s current status and its history over time (SCRUM-166). Cleaned up the codebase by putting two unused variables to proper use and strengthening the CI pipeline so lint warnings fail the build and every pull request is checked (SCRUM-211). Fixed the pipeline failure on main caused by two conflicting lint fixes from separate merges.
+
+*Code Delivered:
+
+server/src/models/User.js, server/src/queries/resumeQueries.js, server/src/routes/resumeRoutes.js: embedded resume; removed models/Resume.js (SCRUM-158)
+server/src/models/Application.js and Application.test.js: statuses, status history, unique index (SCRUM-163)
+server/src/routes/applicationRoutes.js and server/tests/applicationRoutes.integration.test.js: apply, my applications, and status update endpoints, with 17 integration tests (SCRUM-164)
+client/src/api/applicationApi.js, client/src/components/JobDetail.jsx and JobDetail.test.jsx: apply flow and confirmation (SCRUM-165)
+client/src/components/MyApplications.jsx and MyApplications.test.jsx, plus updates to Navbar.jsx, App.jsx, and index.css (SCRUM-166)
+server/src/middleware/auth.js and auth.test.js, server/src/server.js, client/src/context/AuthContext.jsx, both package.json lint scripts, and .github/workflows/test-pipeline.yaml (SCRUM-211)
+
+*Peer Review & QA: Reviewed and approved the recruiter dashboard and job posting PR (SCRUM-146, PR #28): ran the full server lint and test suite, and manually tested recruiter and job seeker sign-up, posting, editing, and permissions in the browser, confirming the stored data in MongoDB Atlas. Tested my own features end to end, including applying to jobs, changing statuses as a recruiter, and confirming the results in the frontend and in Atlas. Identified that SCRUM-161/162 and SCRUM-164/165 overlapped and coordinated with the team on combining them.
+
+*Administration: [Meeting minutes or other team duties this sprint.] Uploaded my Sprint 2 AI Usage Log to my AI_Log folder. Organized my SCRUM-105 subtasks into one subtask branch merged into the SCRUM-105 story branch, following the team’s branching structure.
+
+*Capacity: Worked for 15h/week
