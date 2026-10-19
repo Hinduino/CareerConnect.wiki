@@ -24,6 +24,7 @@
 - I worked on **SCRUM-227 – Create and Link GitHub User Stories and Assigned Tasks**, alongside Hind Houfaidi. We created GitHub issues for Sprint 2 stories, assigned implementation tasks, and linked them to the corresponding Jira issues.
 - I worked on **SCRUM-244 – Compile and Submit the One-Page Sprint 2 Summary Report**, which is currently in progress.
 - I helped keep the Jira board and GitHub issues organized to make it easier for the team to track development progress.
+- Did the whole website testing **SCRUM-147 – Test whole sprint 2 implementations**
 
 **Capacity**
 
