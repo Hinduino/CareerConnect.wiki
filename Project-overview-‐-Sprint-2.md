@@ -24,7 +24,7 @@ Display uploaded resumes and profile information.
 
 Improve the user interface and fix database and server connections.
 
-## 2. Job Search and Job Listing Interface (KAVYA AND JHONNY)
+## 2. Job Search and Job Listing Interface (KAVYA AND JOHNNY)
 
 For this feature, we focused on improving how users search for and view available jobs. The goal was to make job searching easier by displaying relevant job opportunities and giving users the chance to filter the results. We also worked on connecting the interface to the backend and database to ensure that job information was displayed correctly.
 
@@ -94,7 +94,7 @@ Connect the recruiter dashboard to the backend and database.
 
 Continue development and improvements during Sprint 3.
 
-## 5. Build a Pipeline (NEW FEATURE)
+## 5. Build a Pipeline (NEW FEATURE - JOHNNY)
 
 During Sprint 2, we introduced a new feature focused on building an automated development pipeline. The purpose of this pipeline is to make the development process more efficient by automating tasks such as building and testing the application. It also helps the team detect issues earlier and makes integrating changes from different team members easier.
 
@@ -120,7 +120,7 @@ Improve code integration and reduce manual development tasks.
 
 Help maintain the stability of the application.
 
-## 6. AI Chatbot Integration (NEW FEATURE)
+## 6. AI Chatbot Integration (NEW FEATURE - JOHNNY)
 
 Another new feature introduced during Sprint 2 was the AI chatbot. The goal of this feature is to make the user experience better through the provision of assistance directly within the application. Users will be able to interact with the chatbot to ask questions related to job searching, applications, and other platform features. This feature is intended to make the platform easier to navigate and provide users with quicker access to information.
 
