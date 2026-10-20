@@ -24,7 +24,7 @@ During Sprint 2, we continued improving the user profile and resume management s
 
 * Improve the user interface and fix database and server connections.
 
-## 2. Job Search and Job Listing Interface (KAVYA AND JOHNNY)
+## 2. Job Search and Job Listing Interface (KAVYA)
 
 For this feature, we focused on improving how users search for and view available jobs. The goal was to make job searching easier by displaying relevant job opportunities and giving users the chance to filter the results. We also worked on connecting the interface to the backend and database to ensure that job information was displayed correctly.
 
