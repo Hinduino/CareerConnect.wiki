@@ -1,7 +1,6 @@
 # Here is the detailed member contribution log - Sprint 2:
 
 ## Team member: Thanh Samdara Thach
-### Team Member: Thanh Samdara Thach
 
 **Tasks Completed:**
 
@@ -55,3 +54,40 @@
 **Capacity**
 
 - Worked for 15h/week.
+
+
+## Team Member: Hind Houfaidi
+
+**Tasks Completed:**
+
+  - **User Registration & Login Validation (SCRUM-196):** Enhanced the existing authentication functionality by implementing separate Login and Sign Up modes (SCRUM-197), email format validation and normalization (SCRUM-198), password complexity and confirmation validation (SCRUM-199), improved registration and login error handling (SCRUM-200), and frontend authentication context and API integration (SCRUM-201). Also completed manual authentication and security testing (SCRUM-202) and verified backend syntax and frontend production build (SCRUM-203).
+  - **Recruiter Dashboard & Posting Management (SCRUM-146):** Implemented recruiter job posting deletion (SCRUM-172), improved job posting API validation and error handling (SCRUM-173), added the recruiter application inbox (SCRUM-174), and implemented first-come, first-served application handling (SCRUM-175). Completed overall implementation testing (SCRUM-216), application inbox testing (SCRUM-217), and MongoDB integration testing (SCRUM-218), including 40 passing backend integration tests and 35 passing frontend unit tests.
+  - **Frontend Bug Fix (SCRUM-219):** Identified and corrected a failing Recruiter Dashboard unit test by updating the expected posting date text comparison. Kept the existing frontend functionality unchanged and verified that all 35 frontend unit tests passed. Merged the correction through GitHub PR #35.
+  - **Sprint 2 Project Planning (SCRUM-229):** Updated the Jira project board, backlog, sprint plan, task assignments, and statuses to reflect the team's progress.
+  - **GitHub User Stories & Task Organization (SCRUM-227):** Worked with Thanh to organize Sprint 2 user stories, break them into assigned tasks, and maintain links between Jira and GitHub.
+  - **AI Usage Documentation (SCRUM-230 / SCRUM-231):** Prepared the individual Sprint 2 AI Usage Log, documenting AI-assisted development, technical questions, validation, and decisions.
+  - **Contribution Documentation (SCRUM-237 / SCRUM-246):** Prepared the individual Sprint 2 contribution log, including completed tasks, collaboration, testing, and supporting evidence.
+
+**Peer Review & Collaboration:**
+
+  - **SCRUM-211 – Cleanup Codebase:** Completed DEV Review 2 (SCRUM-215), reviewing the codebase cleanup changes.
+  - **SCRUM-45 – User Profile and Resume Management:** Completed DEV Review 1 (SCRUM-47), reviewing the profile creation, editing, display, and resume management implementation.
+  - **SCRUM-142 – Job Search & Job Listing Interface:** Completed DEV Review 2 (SCRUM-153), reviewing the job listing interface, search and filtering functionality, and job detail navigation.
+  - **SCRUM-24 – Test Implementation:** Completed DEV Review 2 (SCRUM-207), reviewing the testing implementation and related pipeline changes.
+  - **SCRUM-158 – Fix Database Issue:** Completed DEV Review 2 (SCRUM-184), reviewing the changes related to database integration and user/resume data storage.
+  - **SCRUM-179 – Fix Connection Issue (Server and Frontend):** Completed DEV Review 2 (SCRUM-183), reviewing the changes related to frontend and backend connectivity.
+
+During peer reviews, checked code structure, functionality, integration, error handling, and consistency with the project's requirements. Participated in the team's pull request review and approval process and helped verify changes before merging.
+
+**Meetings & Administration:**
+
+  - Participated in Sprint 2 planning, team meetings, development coordination, and task assignments.
+  - Worked with Thanh on Jira and GitHub user story organization and task distribution.
+  - Updated the sprint board, backlog, task statuses, and development progress.
+  - Coordinated pull request reviews and communicated implementation and testing progress through Microsoft Teams.
+  - Helped prepare and organize Sprint 2 documentation, including AI usage logs, contribution records, and validation evidence.
+  - Started preparing the Sprint 2 feature demonstration (SCRUM-238 / SCRUM-239).
+
+**Capacity:**
+
+  - Worked for 25h/week.
