@@ -68,6 +68,32 @@
   - **AI Usage Documentation (SCRUM-230 / SCRUM-231):** Prepared the individual Sprint 2 AI Usage Log, documenting AI-assisted development, technical questions, validation, and decisions.
   - **Contribution Documentation (SCRUM-237 / SCRUM-246):** Prepared the individual Sprint 2 contribution log, including completed tasks, collaboration, testing, and supporting evidence.
 
+**Supporting Evidence – Sprint 2**
+
+- SCRUM-173 | PR #34 – Job API validation
+https://github.com/Hinduino/CareerConnect/pull/34
+
+- SCRUM-174 | PR #31 – Application inbox
+https://github.com/Hinduino/CareerConnect/pull/31
+
+- SCRUM-175 | PR #33 – Application ordering
+https://github.com/Hinduino/CareerConnect/pull/33
+
+- SCRUM-219 | PR #35 – Frontend test bug fix
+https://github.com/Hinduino/CareerConnect/pull/35
+
+- SCRUM-196 | Registration and login validation
+https://hinduino.atlassian.net/browse/SCRUM-196
+
+- SCRUM-146 | Recruiter dashboard and posting management
+https://hinduino.atlassian.net/browse/SCRUM-146
+
+- SCRUM-229 | Sprint board and backlog updates
+https://hinduino.atlassian.net/browse/SCRUM-229
+
+- SCRUM-246 | Individual contribution log
+https://hinduino.atlassian.net/browse/SCRUM-246
+
 **Peer Review & Collaboration:**
 
   - **SCRUM-211 – Cleanup Codebase:** Completed DEV Review 2 (SCRUM-215), reviewing the codebase cleanup changes.
