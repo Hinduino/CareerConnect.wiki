@@ -18,6 +18,7 @@
 
 **Meetings & Administration:**
 
+- I was Scrum Master and in charge of planning and task distribution.
 - I attended team meetings and participated in discussions about Sprint 3 tasks, bug fixes, code coverage, and overall development progress.
 - I helped keep the Jira board and GitHub issues organized by tracking assigned tasks, reviewing completed stories, and updating their progress.
 - I participated in discussions about improving code quality, database performance, and test coverage requirements.
