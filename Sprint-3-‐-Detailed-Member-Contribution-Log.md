@@ -100,7 +100,7 @@
 
 ## Meetings & Administration
 
-- Participated in Sprint 3 planning, team meetings, and development coordination.
+- Participated in Sprint 3 team meetings, and development coordination.
 - Maintained Jira task updates and documented development, testing, and review progress.
 - Coordinated pull request reviews and communicated testing results and identified issues with teammates.
 - Prepared screenshots, testing evidence, and documentation supporting Sprint 3 deliverables.
