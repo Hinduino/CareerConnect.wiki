@@ -29,7 +29,7 @@
 - Worked for 21h/week.
 
 
-# Sprint 3 – Individual Contribution Log
+# Team Member: Hind Houfaidi
 
 **Tasks Completed:**
 
