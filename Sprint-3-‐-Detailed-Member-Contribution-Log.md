@@ -34,7 +34,14 @@
 **Tasks Completed:**
 
 - **Application Status Tracking and Recruiter Management (SCRUM-106):** Implemented responsive UI and role-based navigation (SCRUM-276), job seeker application status tracking and basic statistics (SCRUM-277), redesigned job seeker job listings and applications interfaces (SCRUM-314), recruiter application status management (SCRUM-315), centralized recruiter applications dashboard (SCRUM-316), and recruiter application search and filtering (SCRUM-317).
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-106
+  - **Jira:** https://soen341.atlassian.net/browse/SCRUM-106 
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-276
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-277
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-314
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-315
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-316
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-317
+
   - **PR #50:** https://github.com/Hinduino/CareerConnect/pull/50
 
 - **Public Job Browsing Fix (SCRUM-299):** Completed SCRUM-300 by fixing job postings not displaying correctly for unauthenticated visitors. Updated `JobDetail.jsx` to support public job browsing, display an Apply Now button, require authentication before applying, and automatically focus the login email field.
