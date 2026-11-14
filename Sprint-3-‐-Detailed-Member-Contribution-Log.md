@@ -41,7 +41,6 @@
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-315
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-316
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-317
-
   - **PR #50:** https://github.com/Hinduino/CareerConnect/pull/50
 
 - **Public Job Browsing Fix (SCRUM-299):** Completed SCRUM-300 by fixing job postings not displaying correctly for unauthenticated visitors. Updated `JobDetail.jsx` to support public job browsing, display an Apply Now button, require authentication before applying, and automatically focus the login email field.
