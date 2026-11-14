@@ -51,7 +51,7 @@
 - **Sprint 3 AI Usage Documentation (SCRUM-262):** Worked on the individual AI usage log covering AI-assisted development, troubleshooting, and validation activities.
   - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-262
 
-## 2. Testing & Validation Performed
+## 2. Testing & Validation
 
 - **Job Application Submission and Resume Management (SCRUM-312):** Validated resume upload, viewing, downloading, replacement, and deletion; application submission using uploaded resumes; application cancellation; and application status updates. Verified the frontend production build, backend connectivity, and MongoDB Atlas connection. Documented testing evidence and screenshots.
   - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-312
