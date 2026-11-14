@@ -48,7 +48,7 @@
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Frontend UI Correction (SCRUM-327):** Completed SCRUM-328 by reducing excessive footer spacing on the Find Jobs page. Adjusted CSS padding and margins without affecting job listings or search functionality.
-  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-328
+  - **Jira:** https://soen341.atlassian.net/browse/SCRUM-327
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Sprint 3 Contribution Documentation (SCRUM-256):** Prepared the individual contribution log documenting development activities, testing, peer reviews, and supporting evidence.
@@ -60,57 +60,55 @@
 ## 2. Testing & Validation
 
 - **Job Application Submission and Resume Management (SCRUM-312):** Validated resume upload, viewing, downloading, replacement, and deletion; application submission using uploaded resumes; application cancellation; and application status updates. Verified the frontend production build, backend connectivity, and MongoDB Atlas connection. Documented testing evidence and screenshots.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-312
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-312
   - **PR #48:** https://github.com/Hinduino/CareerConnect/pull/48
 
 - **Public Job Browsing (SCRUM-301):** Tested public job listings and job details, authentication requirements for applications, and authenticated application functionality.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-301
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-301
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Footer UI Correction (SCRUM-328):** Visually tested the updated footer spacing and verified that job listings and search functionality remained unaffected.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-328
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-328
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Navigation Cleanup (SCRUM-297):** Verified the removal of the unused Features button, checked the remaining navigation elements, and attached screenshot evidence.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-297
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-297
 
-- **Saved Jobs and Notifications (SCRUM-284):** Executed 128 frontend tests and 249 backend tests, all passing. Verified basic Saved Jobs functionality and the Notifications panel. Reviewed coverage and documented insufficient notification route coverage and scenarios requiring further validation.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-284
+- **Saved Jobs, Notifications, and Testing (SCRUM-284):** Completed DEV Review 2, reviewing and testing the Saved Jobs and Notifications implementation. For PR #57, executed 128 frontend tests and 249 backend tests, all passing, and manually verified basic Saved Jobs functionality and the Notifications panel. Additionally, validated PR #59 by executing 298 backend tests across 24 suites, all passing, with 89.43% statement coverage, 82.10% branch coverage, 96% function coverage, and 89.34% line coverage. Confirmed successful ESLint validation and documented coverage gaps and Jest configuration warnings.
+
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-284
   - **PR #57:** https://github.com/Hinduino/CareerConnect/pull/57
-
-- **Unit and Integration Testing (SCRUM-282 / SCRUM-291):** Executed 298 backend tests across 24 test suites, all passing. Verified 89.43% statement coverage, 82.10% branch coverage, 96% function coverage, and 89.34% line coverage. Confirmed successful ESLint validation and identified the remaining Jest configuration warning.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-282
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-291
   - **PR #59:** https://github.com/Hinduino/CareerConnect/pull/59
+
 
 ## 3. Peer Reviews Completed
 
 - **SCRUM-297 – Remove Unused FEATURE Button (SCRUM-294):** Completed DEV Review 1, reviewing the navigation cleanup and performing local visual testing to verify the removal of the unused button and correct display of the remaining navigation elements.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-297
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-297
 
 - **SCRUM-275 – Job Application Submission and Management (SCRUM-267):** Completed DEV Review 2, reviewing the implementation and testing resume management, job application submission, cancellation, and status updates.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-275
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-275
   - **PR #48:** https://github.com/Hinduino/CareerConnect/pull/48
 
 - **SCRUM-284 – Saved Jobs, Favourites, Notifications, and Reminders (SCRUM-109):** Completed DEV Review 2, reviewing the implementation, executing automated frontend and backend tests, validating basic functionality, and documenting coverage concerns and recommended follow-up actions.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-284
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-284
   - **PR #57:** https://github.com/Hinduino/CareerConnect/pull/57
 
 - **SCRUM-221 – AI Chatbox (SCRUM-111):** Completed DEV Review 2, reviewing the AI Chatbox implementation and associated functionality and testing.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-221
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-221
 
-- **PR #59 – Unit and Integration Tests:** Reviewed the testing implementation, independently executed backend tests and coverage checks, verified ESLint results, and documented the remaining Jest configuration warning.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-282
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-291
+- **SCRUM-109 – Unit and Integration Tests:** Reviewed the testing implementation, independently executed backend tests and coverage checks, verified ESLint results, and documented the remaining Jest configuration warning.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-284
   - **PR #59:** https://github.com/Hinduino/CareerConnect/pull/59
 
-## Meetings & Administration
+**Meetings & Administration:**
 
-- Participated in Sprint 3 team meetings, and development coordination.
-- Maintained Jira task updates and documented development, testing, and review progress.
-- Coordinated pull request reviews and communicated testing results and identified issues with teammates.
+- Participated in team meetings and development coordination.
+- Updated Jira task statuses and documented development, testing, and review progress.
+- Coordinated GitHub pull request reviews and communicated testing results and identified issues with teammates.
 - Prepared screenshots, testing evidence, and documentation supporting Sprint 3 deliverables.
+- Worked on individual contribution and AI usage logs (SCRUM-256 and SCRUM-262).
 
 ## Capacity
 
-- **25 hours/week.**
+- **23 hours/week.**
