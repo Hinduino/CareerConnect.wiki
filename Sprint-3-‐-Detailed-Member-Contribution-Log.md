@@ -44,18 +44,18 @@
   - **PR #50:** https://github.com/Hinduino/CareerConnect/pull/50
 
 - **Public Job Browsing Fix (SCRUM-299):** Completed SCRUM-300 by fixing job postings not displaying correctly for unauthenticated visitors. Updated `JobDetail.jsx` to support public job browsing, display an Apply Now button, require authentication before applying, and automatically focus the login email field.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-300
+  - **Jira:** https://soen341.atlassian.net/browse/SCRUM-299
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Frontend UI Correction (SCRUM-327):** Completed SCRUM-328 by reducing excessive footer spacing on the Find Jobs page. Adjusted CSS padding and margins without affecting job listings or search functionality.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-328
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-328
   - **PR #55:** https://github.com/Hinduino/CareerConnect/pull/55
 
 - **Sprint 3 Contribution Documentation (SCRUM-256):** Prepared the individual contribution log documenting development activities, testing, peer reviews, and supporting evidence.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-256
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-256
 
 - **Sprint 3 AI Usage Documentation (SCRUM-262):** Worked on the individual AI usage log covering AI-assisted development, troubleshooting, and validation activities.
-  - **Jira:** https://hinduino.atlassian.net/browse/SCRUM-262
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-262
 
 ## 2. Testing & Validation
 
