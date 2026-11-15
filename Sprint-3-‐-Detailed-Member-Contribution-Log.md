@@ -112,3 +112,31 @@
 ## Capacity
 
 - **23 hours/week.**
+
+# Team Member: Johnny Quach 
+## Tasks Completed:
+- [SCRUM-282: TEST - Unit and Integration Tests](https://soen341.atlassian.net/jira/browse/SCRUM-282) Implemented many unit tests and integration tests for the client-side and server-side. Increased the code coverage. Ran lint, unit tests, and integration tests. All passed. 
+- [SCRUM-291: TEST - Test the implementation](https://soen341.atlassian.net/jira/browse/SCRUM-291) Tested the implementation by covering the acceptance criteria defined. 
+  - Pull request for SCRUM-282 and SCRUM-291: [#59](https://github.com/Hinduino/CareerConnect/pull/59) 
+- [SCRUM-304: DEV – Implement AI](https://soen341.atlassian.net/jira/browse/SCRUM-304) from [SCRUM-110: AI-Powered Resume Feedback, Job Matching, and Team-Proposed AI functionalities](https://soen341.atlassian.net/browse/SCRUM-110) Changed the style of the AI chatbot. Modified the UI of the AI chatbot. Improved the style of the responses from the AI chatbot. Implemented a new section for AI recommended job postings based on the applicant’s profile information or resume content. Implemented a new section that shows AI resume recommendations available in the applicant’s profile. 
+  - Pull request for SCRUM-110: [#61](https://github.com/Hinduino/CareerConnect/pull/61)
+## Peer Review & Collaboration: 
+- Reviewed and approved many pull requests: 
+  - [SCRUM-298: DEV - REVIEW 2](https://soen341.atlassian.net/jira/browse/SCRUM-298) for [SCRUM-294](https://soen341.atlassian.net/browse/SCRUM-294) 
+    - [Pull Request #49](https://github.com/Hinduino/CareerConnect/pull/49) 
+  - [SCRUM-269: DEV - REVIEW 1](https://soen341.atlassian.net/jira/browse/SCRUM-269) for [SCRUM-266](https://soen341.atlassian.net/browse/SCRUM-266) 
+    - [Pull Request #47](https://github.com/Hinduino/CareerConnect/pull/47) 
+  - [SCRUM-274: DEV - REVIEW 1](https://soen341.atlassian.net/jira/browse/SCRUM-274) for [SCRUM-267](https://soen341.atlassian.net/browse/SCRUM-267) 
+    - [Pull Request #48](https://github.com/Hinduino/CareerConnect/pull/48) 
+  - [SCRUM-280: DEV - REVIEW 2](https://soen341.atlassian.net/jira/browse/SCRUM-280) for [SCRUM-106](https://soen341.atlassian.net/browse/SCRUM-106)  
+    - [Pull Request #50](https://github.com/Hinduino/CareerConnect/pull/50) 
+  - [SCRUM-332: DEV - REVIEW 2](https://soen341.atlassian.net/jira/browse/SCRUM-332) for [SCRUM-320](https://soen341.atlassian.net/browse/SCRUM-320) 
+    - [Pull Request #56](https://github.com/Hinduino/CareerConnect/pull/56) 
+## Meetings & Administration: 
+- Attended all team meetings and participated in some of the discussion during the meetings.
+- Assisted in producing the November 12 meeting minutes document. 
+- Wrote individual contribution log. 
+- [SCRUM-260](https://soen341.atlassian.net/browse/SCRUM-260): Made sure all members did post their AI usage logs to the repository. 
+- Posted AI Usage Logs. 
+## Capacity
+- 18 hours/week 
