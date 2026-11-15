@@ -116,7 +116,7 @@
 # Team Member: Johnny Quach 
 ## Tasks Completed:
 - [SCRUM-282: TEST - Unit and Integration Tests](https://soen341.atlassian.net/jira/browse/SCRUM-282) Implemented many unit tests and integration tests for the client-side and server-side. Increased the code coverage. Ran lint, unit tests, and integration tests. All passed. 
-- [SCRUM-291: TEST - Test the implementation](https://soen341.atlassian.net/jira/browse/SCRUM-291) Tested the implementation by covering the acceptance criteria defined. 
+- [SCRUM-291: TEST - Test the implementation](https://soen341.atlassian.net/jira/browse/SCRUM-291) Tested the implementation by covering all acceptance tests defined. 
   - Pull request for SCRUM-282 and SCRUM-291: [#59](https://github.com/Hinduino/CareerConnect/pull/59) 
 - [SCRUM-304: DEV – Implement AI](https://soen341.atlassian.net/jira/browse/SCRUM-304) from [SCRUM-110: AI-Powered Resume Feedback, Job Matching, and Team-Proposed AI functionalities](https://soen341.atlassian.net/browse/SCRUM-110) Changed the style of the AI chatbot. Modified the UI of the AI chatbot. Improved the style of the responses from the AI chatbot. Implemented a new section for AI recommended job postings based on the applicant’s profile information or resume content. Implemented a new section that shows AI resume recommendations available in the applicant’s profile. 
   - Pull request for SCRUM-110: [#61](https://github.com/Hinduino/CareerConnect/pull/61)
