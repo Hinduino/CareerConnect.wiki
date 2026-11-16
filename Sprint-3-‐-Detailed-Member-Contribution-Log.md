@@ -202,3 +202,36 @@
 ## Capacity
 
 - **18 hours/week.**
+
+
+# Team Member: Kavya Patel
+
+**Tasks Completed:**
+- I worked on [SCRUM-309](https://soen341.atlassian.net/jira/browse/SCRUM-309) – **DEV - Implement History Dashboard** (under Epic [SCRUM-106](https://soen341.atlassian.net/jira/browse/SCRUM-106)), where I built the dedicated "My Applications" history dashboard displaying candidate submissions in reverse chronological order with color-coded status badges (Applied, Under Review, Interview, Offered, Rejected, Offer Declined, Cancelled), a detailed job modal view, candidate application withdrawal, and the candidate-initiated job offer rejection flow. I also resolved Mongoose schema issues and aligned backend query functions.
+- I worked on [SCRUM-310](https://soen341.atlassian.net/jira/browse/SCRUM-310) – **DEV - Implement Recruiter Posting Management** (under Epic [SCRUM-106](https://soen341.atlassian.net/jira/browse/SCRUM-106)), where I created the Recruiter Postings dashboard supporting full CRUD operations, modal-based creation/editing with validation, archive/unarchive lifecycle management, per-posting application count badges, strict recruiter ownership authorization, and a candidate review drilldown panel with status/date filtering, status update dropdowns, and resume downloads.
+- I worked on [SCRUM-318](https://soen341.atlassian.net/jira/browse/SCRUM-318) – **DEV - Implement Advanced Job Seeker Application Analytics** (under Epic [SCRUM-106](https://soen341.atlassian.net/jira/browse/SCRUM-106)), where I built the dashboard embedded into the candidate's "My Applications" view, displaying KPI metric cards (Total Applications, Active in Pipeline, Offers Extended, and Recruiter Response Rate), a visual status breakdown bar, and an application activity timeline chart tracking submission volume over time with dynamic synchronization.
+- I worked on [SCRUM-281](https://soen341.atlassian.net/jira/browse/SCRUM-281) – **DEV - Implement FAVORITE feature** (under Epic [SCRUM-109](https://soen341.atlassian.net/jira/browse/SCRUM-109)), where I added savedJobs persistence to the User schema, created atomic query helpers (toggleFavoriteJob, getFavoriteJobIds, getFavoriteJobs in favoriteQueries.js) and role-protected endpoints, built interactive ☆ Save Job / ★ Saved toggle buttons on JobList.jsx and JobDetail.jsx, and added a dedicated "Saved Jobs" view in the Applicant Workspace sidebar (SavedJobs.jsx).
+- I worked on [SCRUM-293](https://soen341.atlassian.net/jira/browse/SCRUM-293) – **DEV - Implement notification feature** (under Epic [SCRUM-109](https://soen341.atlassian.net/jira/browse/SCRUM-109)), where I created the Notification Mongoose model, and authenticated endpoints, integrated automatic notification triggers into applicationRoutes.js for new submissions and status updates, and built the real-time NotificationBell.jsx dropdown component with unread badge counters in Navbar.jsx.
+- I also wrote **Jest unit test suites (favoriteQueries.test.js and notificationQueries.test.js)** and resolved strict React ESLint and CI branch-coverage threshold issues so that all frontend/backend linters, unit tests, and integration test suites passed cleanly. 
+
+**Peer Review & Collaboration:**
+- I reviewed [SCRUM-320](https://soen341.atlassian.net/jira/browse/SCRUM-320) – Update the Database + Refactoring + Code Coverage via subtask [SCRUM-331](https://soen341.atlassian.net/jira/browse/SCRUM-331) (DEV - REVIEW 1) (PR: https://github.com/Hinduino/CareerConnect/pull/56), verifying database updates, refactoring, data consistency fixes, and test coverage improvements.
+- I reviewed [SCRUM-266](https://soen341.atlassian.net/jira/browse/SCRUM-266) – Applicants Location Does Not Appear via subtask SCRUM-270 (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/47), verifying that applicants' location fields render properly in the recruiter interface.
+- I reviewed [SCRUM-299](https://soen341.atlassian.net/jira/browse/SCRUM-299) – Job Posts Not Displayed via subtask [SCRUM-303](https://soen341.atlassian.net/jira/browse/SCRUM-303) (DEV - REVIEW 2), verifying the fix ensuring job postings display properly.
+- I reviewed [SCRUM-327](https://soen341.atlassian.net/jira/browse/SCRUM-327) – Fix UI via subtask [SCRUM-330](https://soen341.atlassian.net/jira/browse/SCRUM-330) (DEV - REVIEW 2), checking the updated user interface for consistency, layout, and compatibility.
+- I reviewed [SCRUM-300](https://soen341.atlassian.net/jira/browse/SCRUM-300) & [SCRUM-328](https://soen341.atlassian.net/jira/browse/SCRUM-328) – Fix public job application flow and footer spacing (PR: https://github.com/Hinduino/CareerConnect/pull/55 ), verifying the public job application workflow fix and UI footer spacing consistency.
+- I reviewed and tested [SCRUM-110](https://soen341.atlassian.net/jira/browse/SCRUM-110) – AI-Powered Resume Feedback, Job Matching, and Tailoring via subtask [SCRUM-308](https://soen341.atlassian.net/jira/browse/SCRUM-308) (DEV - REVIEW 2)  (PR: https://github.com/Hinduino/CareerConnect/pull/61 ), verifying its implementation, functionality, and integration with the CareerConnect platform.
+- I coordinated pull request reviews in Microsoft Teams following the Team Process Definition, linking Jira stories and Github PR.
+- I worked with team members to test cross-role workflows end-to-end (job seeker submission and offer decline flows, recruiter status updates and posting management, favorite job persistence, and real-time notifications) and verified compatibility across the frontend, backend, database, and CI pipeline. 
+
+
+**Meetings & Administration:**
+- I attended team meetings and participated in discussions regarding Sprint 3 epic breakdowns, task assignments, CI/CD test coverage thresholds, and feature integration.
+- I updated Jira subtasks progress, maintained traceability between Jira stories and GitHub pull requests, and consolidated related epic branches/PRs for cleaner code reviews.
+- I compiled and maintained my individual Sprint 3 AI Usage Logs with prompts, validation evidence, and reflections, and prepared my personal Sprint 3 PDF report in my AI_Log subdirectory- [SCRUM 264](https://soen341.atlassian.net/jira/browse/SCRUM-264).
+- I prepared and verified my implemented features for the Sprint 3 demonstration. 
+- I worked on the Sprint-3 Summary Report, and submitted it to Moodle.
+
+
+**Capacity:**
+- Worked for 20h/week.
