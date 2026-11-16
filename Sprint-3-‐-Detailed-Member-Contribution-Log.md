@@ -141,64 +141,65 @@
 ## Capacity
 - 18 hours/week 
 
-Team Member: Nazila Hoche Abdi
-Tasks Completed:
+# Team Member: Nazila Hoche Abdi
 
-1. Development & Testing Tasks
-Unit and Integration Tests for Application Tracking (SCRUM-278, parent SCRUM-106): Wrote unit and integration tests for all SCRUM-106 features from PR #50, #51 and #52: recruiter application status updates and access control, the recruiter applications dashboard (search, status filter, resume download), job seeker application history, withdraw and decline offer flows, recruiter posting management (create, edit, archive, applicant counts), and job seeker application analytics. Added 158 tests across 8 new files (server integration, server unit and client component tests) without modifying existing files. Documented 9 bugs found during testing as it.failing tests so the pipeline stays green until they are fixed. Validation: client lint passed, server lint passed, 128 client unit tests, 52 server unit tests and 123 server integration tests passed.
+**Tasks Completed:**
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-278
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-106
-PR #53: https://github.com/Hinduino/CareerConnect/pull/53
+- **Unit and Integration Tests for Application Tracking (SCRUM-278, parent SCRUM-106):** Wrote unit and integration tests for all SCRUM-106 features from PR #50, #51 and #52: recruiter application status updates and access control, the recruiter applications dashboard (search, status filter, resume download), job seeker application history, withdraw and decline offer flows, recruiter posting management (create, edit, archive, applicant counts), and job seeker application analytics. Added 158 tests across 8 new files (server integration, server unit and client component tests) without modifying existing files. Documented 9 bugs found during testing as `it.failing` tests so the pipeline stays green until they are fixed. Validated with client and server ESLint, 128 client unit tests, 52 server unit tests and 123 server integration tests, all passing.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-278
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-106
+  - **PR #53:** https://github.com/Hinduino/CareerConnect/pull/53
 
-Unit and Integration Tests for AI Features (SCRUM-305, parent SCRUM-110): Wrote tests for AI resume feedback and AI job recommendations: resume file validation (PDF, DOC, DOCX), the original resume staying unchanged after analysis, AI outages not affecting resume management, validation of AI replies, recommendations with an empty profile or no active jobs, archived and expired postings excluded, the complete recommended job to save to apply workflow, and loading, error and empty states in the interface. Added a regression test for scanned PDFs after the pdf-parse 2 upgrade. The AI service is mocked in all tests. Tests were merged into PR #61.
+- **Unit and Integration Tests for AI Features (SCRUM-305, parent SCRUM-110):** Wrote tests for AI resume feedback and AI job recommendations: resume file validation (PDF, DOC, DOCX), the original resume staying unchanged after analysis, AI outages not affecting resume management, validation of AI replies, recommendations with an empty profile or no active jobs, archived and expired postings excluded, the complete recommended job to save to apply workflow, and loading, error and empty states in the interface. Added a regression test for scanned PDFs after the `pdf-parse` 2 upgrade. The AI service is mocked in all tests. Tests were merged into PR #61.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-305
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-110
+  - **PR #61:** https://github.com/Hinduino/CareerConnect/pull/61
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-305
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-110
-PR #61: https://github.com/Hinduino/CareerConnect/pull/61
+- **AI Feature Bug Fix (SCRUM-110):** While testing, identified why AI Resume Feedback and Recommendations failed against the live AI service while the AI chat worked. Fixed both routes by adding an explicit final request to the AI, raising `max_tokens`, removing `temperature: 0`, reading answers returned in a reasoning field, and logging `finish_reason` when a reply cannot be used. Also fixed a regression from the `pdf-parse` 2 upgrade where scanned resumes were sent to the AI instead of being rejected, by disabling the page markers added to extracted text in `documentText.js`. Pushed the fix to PR #61; all tests and ESLint passed.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-110
+  - **PR #61:** https://github.com/Hinduino/CareerConnect/pull/61
 
-AI Feature Bug Fix (SCRUM-110): While testing, identified why AI Resume Feedback and Recommendations failed against the live AI service while the AI chat worked. Fixed both routes by adding an explicit final request to the AI, raising max_tokens, removing temperature: 0, reading answers returned in a reasoning field, and logging finish_reason when a reply cannot be used. Also fixed a regression from the pdf-parse 2 upgrade where scanned resumes were sent to the AI instead of being rejected (page markers added to extracted text). Pushed the fix to PR #61; all tests and lint passed.
+- **Sprint 2 AI Usage Log:** Found that my Sprint 2 AI usage log was on an unmerged branch and opened a pull request to add it to main.
+  - **PR #54:** https://github.com/Hinduino/CareerConnect/pull/54
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-110
-PR #61: https://github.com/Hinduino/CareerConnect/pull/61
+- **Sprint 3 Contribution Documentation ([SCRUM-ID]):** Prepared the individual contribution log documenting testing, development, peer reviews, and supporting evidence.
+  - **Jira:** [Jira link]
 
-Sprint 2 AI Usage Log: Found that my Sprint 2 AI usage log was on an unmerged branch and opened a pull request to add it to main.
+- **Sprint 3 AI Usage Documentation ([SCRUM-ID]):** Worked on the individual AI usage log covering AI-assisted test writing, debugging, and validation activities.
+  - **Jira:** [Jira link]
 
-PR #54: https://github.com/Hinduino/CareerConnect/pull/54
+## 2. Testing & Validation
 
-Sprint 3 Contribution and AI Usage Documentation ([Jira IDs]): Prepared my individual contribution log and AI usage log for Sprint 3.
+- **Testing the Whole Implementation of Application Tracking (SCRUM-290, parent SCRUM-106):** Manually tested all SCRUM-106 features across job seeker and recruiter accounts. Part 1 (PR #50): 13 tests covering role-based navigation, empty states, applying, status tracking and counts, recruiter status updates, data isolation between recruiters, resume download, search and filtering, and logout. Parts 2 and 3 (PR #51 and #52): 20 tests covering the application history page, analytics, withdraw, decline offer, recruiter posting management, archiving, and applicant counts, with 15 passed, 4 failed (known bugs) and 1 needing a team decision. Found that PR #51 replaced the PR #50 My Applications page, removing the job seeker status filter. Documented all results and screenshots on Jira.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-290
+  - **PR #50:** https://github.com/Hinduino/CareerConnect/pull/50
+  - **PR #51:** https://github.com/Hinduino/CareerConnect/pull/51
+  - **PR #52:** https://github.com/Hinduino/CareerConnect/pull/52
 
-2. Testing & Validation
-Testing the Whole Implementation of Application Tracking (SCRUM-290, parent SCRUM-106): Manually tested all SCRUM-106 features across job seeker and recruiter accounts (seeker1, recruiter1, recruiter22). Part 1 (PR #50): 13 tests covering role-based navigation, empty states, applying, status tracking and counts, recruiter status updates, data isolation between recruiters, resume download, search and filtering, and logout. Part 2 and 3 (PR #51 and #52): 20 tests covering the application history page, analytics, withdraw, decline offer, recruiter posting management, archiving and applicant counts. Results: 15 passed, 4 failed (known bugs), 1 needing a team decision. Found that PR #51 replaced the PR #50 My Applications page, removing the job seeker status filter. Documented all results with screenshots on Jira.
+- **Testing Implementation of AI Features (SCRUM-306, parent SCRUM-110):** Manually tested AI resume feedback, AI job recommendations, and the AI chat resume option in three rounds using purpose-made sample resumes (readable, scanned image-only, and a valid PDF the old library could not read). Round 1 found that Resume Feedback and Recommendations failed against the live AI service and that some valid PDFs were rejected. Round 2 confirmed the PDF fix and found a new scanned-PDF regression. Round 3, after my fix, confirmed that all tested features pass: recommendations, view, save and apply, archived jobs excluded, profile-only recommendations, resume feedback, scanned and previously failing PDFs, and recruiter access. Documented remaining Sprint 4 items (expired postings shown, missing AI-generated label, only the 5 newest jobs considered).
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-306
+  - **PR #61:** https://github.com/Hinduino/CareerConnect/pull/61
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-290
-PR #50: https://github.com/Hinduino/CareerConnect/pull/50
-PR #51: https://github.com/Hinduino/CareerConnect/pull/51
-PR #52: https://github.com/Hinduino/CareerConnect/pull/52
+## 3. Peer Reviews Completed
 
-Testing Implementation of AI Features (SCRUM-306, parent SCRUM-110): Manually tested AI resume feedback, AI job recommendations and the AI chat resume option in three rounds using purpose-made sample resumes (readable, scanned image-only, and a valid PDF the old library could not read). Round 1 found that Resume Feedback and Recommendations failed against the live AI service and that some valid PDFs were rejected. Round 2 confirmed the PDF fix and found a new scanned-PDF regression. Round 3, after my fix, confirmed that all tested features pass: recommendations, view, save and apply, archived jobs excluded, profile-only recommendations, resume feedback, scanned and previously failing PDFs, and recruiter access. Documented remaining Sprint 4 items (expired postings shown, missing AI-generated label, only the 5 newest jobs considered).
+- **PR #50 – Application Tracking and Dashboard Improvements (SCRUM-106):** Pulled and tested the branch locally and approved the pull request.
+  - **Jira:** https://soen341.atlassian.net/browse/SCRUM-106
+  - **PR #50:** https://github.com/Hinduino/CareerConnect/pull/50
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-306
-PR #61: https://github.com/Hinduino/CareerConnect/pull/61
+- **SCRUM-283 – Saved Jobs, Favourites, Notifications, and Reminders (SCRUM-109):** Completed DEV Review 1, reviewing PR #57 (favourites and notifications) and PR #59 (unit and integration tests). Merged each into the current main locally, ran ESLint and all frontend and backend tests (all passing), exercised the new endpoints, and approved both pull requests. Documented follow-up items for a future sprint: notification failures returning an error after the action succeeded, duplicate and dropped status notifications, reminders that cannot trigger without a due date field, and application code included in a test pull request without being described.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-283
+  - **PR #57:** https://github.com/Hinduino/CareerConnect/pull/57
+  - **PR #59:** https://github.com/Hinduino/CareerConnect/pull/59
 
-3. Peer Reviews Completed
-PR #50 – Application Tracking and Dashboard Improvements (SCRUM-106): Pulled and tested the branch locally, and approved the pull request.
+**Meetings & Administration:**
 
-PR #50: https://github.com/Hinduino/CareerConnect/pull/50
+- Participated in team meetings and coordinated the SCRUM-106 testing plan with the team.
+- Made sure every team member posted their Sprint 3 contribution log.
+- Updated Jira task statuses and documented testing results and review findings.
+- Posted pull request review requests and communicated bugs and fixes to teammates.
+- Prepared sample test data, screenshots, and testing evidence supporting Sprint 3 deliverables.
+- Worked on individual contribution and AI usage logs ([SCRUM-ID] and [SCRUM-ID]).
 
-SCRUM-283 – DEV Review 1, Saved Jobs, Favourites, Notifications, and Reminders (SCRUM-109): Reviewed PR #57 (favourites and notifications) and PR #59 (unit and integration tests). Merged each into the current main locally, ran lint and all frontend and backend tests (all passing), exercised the new endpoints, and approved both PRs. Documented follow-up items for a future sprint: notification failures returning an error after the action succeeded, duplicate and dropped status notifications, reminders that cannot trigger without a due date field, and application code included in a test PR without being described.
+## Capacity
 
-Jira: https://soen341.atlassian.net/jira/browse/SCRUM-283
-PR #57: https://github.com/Hinduino/CareerConnect/pull/57
-PR #59: https://github.com/Hinduino/CareerConnect/pull/59
-
-Meetings & Administration:
-
-Participated in team meetings and coordinated the SCRUM-106 testing plan with the team.
-Updated Jira task statuses and documented testing results and review findings.
-Posted pull request review requests and communicated bugs and fixes to teammates.
-Prepared sample test data, screenshots and testing evidence supporting Sprint 3 deliverables.
-Worked on my individual contribution and AI usage logs.
-
-Capacity
-18 hours/week.
+- **18 hours/week.**
