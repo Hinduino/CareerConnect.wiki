@@ -162,12 +162,11 @@
 - **Sprint 2 AI Usage Log:** Found that my Sprint 2 AI usage log was on an unmerged branch and opened a pull request to add it to main.
   - **PR #54:** https://github.com/Hinduino/CareerConnect/pull/54
 
-- **Sprint 3 Contribution Documentation ([SCRUM-ID]):** Prepared the individual contribution log documenting testing, development, peer reviews, and supporting evidence.
-  - **Jira:** [Jira link]
+- **Sprint 3 Contribution Documentation (SCRUM-254):** Prepared the individual contribution log documenting testing, development, peer reviews, and supporting evidence.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-254
 
-- **Sprint 3 AI Usage Documentation ([SCRUM-ID]):** Worked on the individual AI usage log covering AI-assisted test writing, debugging, and validation activities.
-  - **Jira:** [Jira link]
-
+- **Sprint 3 AI Usage Documentation (SCRUM-263):** Worked on the individual AI usage log covering AI-assisted test writing, debugging, and validation activities.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-263
 ## 2. Testing & Validation
 
 - **Testing the Whole Implementation of Application Tracking (SCRUM-290, parent SCRUM-106):** Manually tested all SCRUM-106 features across job seeker and recruiter accounts. Part 1 (PR #50): 13 tests covering role-based navigation, empty states, applying, status tracking and counts, recruiter status updates, data isolation between recruiters, resume download, search and filtering, and logout. Parts 2 and 3 (PR #51 and #52): 20 tests covering the application history page, analytics, withdraw, decline offer, recruiter posting management, archiving, and applicant counts, with 15 passed, 4 failed (known bugs) and 1 needing a team decision. Found that PR #51 replaced the PR #50 My Applications page, removing the job seeker status filter. Documented all results and screenshots on Jira.
@@ -198,7 +197,7 @@
 - Updated Jira task statuses and documented testing results and review findings.
 - Posted pull request review requests and communicated bugs and fixes to teammates.
 - Prepared sample test data, screenshots, and testing evidence supporting Sprint 3 deliverables.
-- Worked on individual contribution and AI usage logs ([SCRUM-ID] and [SCRUM-ID]).
+- Worked on individual contribution and AI usage logs (SCRUM-254 and SCRUM-263).
 
 ## Capacity
 
