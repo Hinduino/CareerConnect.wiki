@@ -12,7 +12,6 @@
 * [SOEN 341 Meeting Minutes- November 12th.pdf](https://github.com/user-attachments/files/34924214/SOEN.341.Meeting.Minutes-.November.12th.pdf)
 
 ### Here are all the Meeting minutes recorded for Sprint-4:
-* [SOEN 341 Meeting Minutes- November 18th.pdf](https://github.com/user-attachments/files/35525248/SOEN.341.Meeting.Minutes-.November.18th.pdf)
-
+* [SOEN 341 Meeting Minutes- November 18th.pdf](https://github.com/user-attachments/files/35525313/SOEN.341.Meeting.Minutes-.November.18th.pdf)
 * [SOEN 341 Meeting Minutes- November 26th.pdf](https://github.com/user-attachments/files/35525272/SOEN.341.Meeting.Minutes-.November.26th.pdf)
 
