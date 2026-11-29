@@ -68,3 +68,27 @@
 ## Capacity
 
 - **20 hours/week.**
+
+# **Team Member: Johnny Quach**
+
+## **Tasks Completed :** 
+* **[SCRUM-342: AI-Enhanced Functionalities]( https://soen341.atlassian.net/browse/SCRUM-342)** Made a few changes to the UI for the **Recommendations** section, and the AI chatbot. Refactored the code for the three functionalities on both the client-side and server-side. Increased the test coverage on all 4 metrics for the three functionalities (AI Resume Feedback, AI Job Suggestions, and AI chatbot) on both the client-side and server-side. Improved the reliability of the system by including new unit and integration tests. 
+* * **Pull Request:** [#70]( https://github.com/Hinduino/CareerConnect/pull/70) 
+
+## **Peer Review & Collaboration :**
+* Reviewed and approved many pull requests: 
+    * [SCRUM-377 : DEV – REVIEW 2](https://soen341.atlassian.net/jira/browse/SCRUM-377) 
+        * [Pull Request #71]( https://github.com/Hinduino/CareerConnect/pull/71) 
+    * [SCRUM-381 : DEV – REVIEW 1](https://soen341.atlassian.net/jira/browse/SCRUM-381) 
+        * [Pull Request #72](https://github.com/Hinduino/CareerConnect/pull/72) 
+    * [SCRUM-345 : DEV – REVIEW 1](https://soen341.atlassian.net/jira/browse/SCRUM-345) 
+        * [Pull Request #74](https://github.com/Hinduino/CareerConnect/pull/74) 
+
+## **Meetings & Administration :**
+* Attended all team meetings and participated in some of the discussion during the meetings.
+* Wrote individual contribution log. 
+* [SCRUM-349]( https://soen341.atlassian.net/browse/SCRUM-349): Made sure all members did post their AI usage logs to the repository. 
+* Posted AI Usage Logs. 
+
+## **Capacity** 
+* 17 hours/week 
