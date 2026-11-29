@@ -27,6 +27,11 @@
 - **Merge Conflict Resolution (SCRUM-338 and SCRUM-341):** After PR #73 was merged, PR #71 conflicted with main in `jobRoutes.js`. Merged main into the PR #71 branch, kept both the new job search and the due date changes, and updated the affected unit test. All checks passed after the merge.
   - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
 
+- **Recruiter Resume Database Cleanup (SCRUM-352, parent SCRUM-350):** Fixed the database side of the bug where recruiter accounts showed a resume section. Removed the resume documents belonging to recruiter accounts from MongoDB so that only job seekers have resumes stored, complementing the PR #67 fix that hides the resume interface and blocks the resume API for recruiters.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-352
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-350
+  - **PR #67:** https://github.com/Hinduino/CareerConnect/pull/67
+
 - **Sprint 4 Contribution Documentation ([SCRUM-398]):** Prepared the individual contribution log documenting development, testing, peer reviews, and supporting evidence.
   - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-398]
 
