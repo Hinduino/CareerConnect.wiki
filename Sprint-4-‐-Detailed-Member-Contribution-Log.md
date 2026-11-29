@@ -1,6 +1,6 @@
 # Team Member: Nazila Hoche Abdi
 
-## 1. Tasks Completed:**
+## 1. Tasks Completed:
 
 - **Job Search and Listings Improvements (SCRUM-365, parent SCRUM-338):** Improved job search and the Find Jobs page. Moved the search logic into a new `jobSearch.js` query builder that hides archived and expired postings, searches keywords across title, company, description and requirements, and filters by location and category. Secured the search against NoSQL and regular expression injection by accepting only text values, escaping special characters and limiting input length. On the Find Jobs page, added an "Apply by" deadline on job cards, a category list built from existing postings, separate empty states for "no results" and "no open jobs" with a Clear filters button, and accessible labels on the search fields.
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-365
