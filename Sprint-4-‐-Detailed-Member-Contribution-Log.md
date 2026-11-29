@@ -92,3 +92,28 @@
 
 ## **Capacity** 
 * 17 hours/week 
+
+# Team Member: Kavya Patel
+
+**Tasks Completed:**
+- I worked on [SCRUM-371](https://soen341.atlassian.net/jira/browse/SCRUM-371) – **DEV - Improve notifications (non-blocking, withdraw and interview notifications, de-duplication fix)** (under Epic [SCRUM-341](https://soen341.atlassian.net/jira/browse/SCRUM-341)), where I improved non-blocking notification delivery for application submissions, offer declines, candidate withdrawals, and interview invitations, added ObjectId string validation/sanitization to resolve SonarCloud NoSQL injection  findings in `applicationRoutes.js`, and aligned unit and integration tests (`applicationRoutes.test.js`, `applicationTracking.test.js`, and `applicationTracking.integration.test.js`) (PR: https://github.com/Hinduino/CareerConnect/pull/71).
+- I worked on [SCRUM-394](https://soen341.atlassian.net/jira/browse/SCRUM-394) – **DEV - Implement missing feature from last sprint** and [SCRUM-372](https://soen341.atlassian.net/jira/browse/SCRUM-372) – **DEV - Add due date to job postings for deadline reminders** (under Epic [SCRUM-341](https://soen341.atlassian.net/jira/browse/SCRUM-341)), where I added application due date support across job posting creation/editing, formatted due date rendering, deadline reminder triggers, and interview scheduling modal workflows (`RecruiterPostings.jsx` and `RecruiterDashboard.test.jsx`) (PR: https://github.com/Hinduino/CareerConnect/pull/71).
+- I worked on [SCRUM-383](https://soen341.atlassian.net/jira/browse/SCRUM-383) – **DEV - Refactoring**, [SCRUM-393](https://soen341.atlassian.net/jira/browse/SCRUM-393) – **TEST - Unit & Integration tests**, and [SCRUM-384](https://soen341.atlassian.net/jira/browse/SCRUM-384) – **TEST - Testing** (under Epic [SCRUM-340](https://soen341.atlassian.net/jira/browse/SCRUM-340)), where I refactored `RecruiterPostings.jsx` and `RecruiterPostings.test.jsx` to extract repeated form state/styles, replace blocking alerts with non-blocking inline feedback banners, support status and application-date filtering/sorting, revoke object URLs after resume downloads, and resolve merge conflicts across `jobRoutes.js`, `jobRoutes.test.js`, `RecruiterPostings.jsx`, and `RecruiterPostings.test.jsx` (PR: https://github.com/Hinduino/CareerConnect/pull/69).
+- I worked on [SCRUM-351](https://soen341.atlassian.net/jira/browse/SCRUM-351) – **DEV - Fix UI** and [SCRUM-353](https://soen341.atlassian.net/jira/browse/SCRUM-353) – **TEST - Testing** (under bug [SCRUM-350](https://soen341.atlassian.net/jira/browse/SCRUM-350)), resolving recruiter-side resume viewing/download UI and testing issues.
+- I also verified **ESLint and Jest unit/integration test suites** across both frontend and backend workspaces so that all linters, unit tests, integration tests, and SonarCloud Quality Gate checks passed cleanly.
+
+**Peer Review & Collaboration:**
+- I reviewed [SCRUM-339](https://soen341.atlassian.net/jira/browse/SCRUM-339) – Job Application Submission and Tracking via subtask [SCRUM-382](https://soen341.atlassian.net/jira/browse/SCRUM-382) (DEV - Reviewer 2) (PR: https://github.com/Hinduino/CareerConnect/pull/72), verifying application submission refactoring, status tracking, and regression test suites.
+- I reviewed [SCRUM-347](https://soen341.atlassian.net/jira/browse/SCRUM-347) – Integrate SonarQube for Continuous Code Quality Inspection via subtask [SCRUM-362](https://soen341.atlassian.net/jira/browse/SCRUM-362) (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/66), verifying SonarCloud CI integration, security vulnerability rules, and code quality checks.
+- I coordinated pull request reviews and branch conflict resolutions in Microsoft Teams following the Team Process Definition, linking Jira stories and subtasks with GitHub PRs (#66, #69, #71, and #72).
+- I worked with team members to test cross-role workflows end-to-end (candidate application submission, withdrawal, and offer decline flows; recruiter interview scheduling, due date reminders, status updates, and resume downloads) and verified compatibility across the frontend, backend, database, CI pipeline, and SonarCloud.
+
+**Meetings & Administration:**
+- I attended team meetings and participated in discussions regarding Sprint 4 refactoring tasks, branch consolidation, unit/integration test coverage, and SonarCloud Quality Gate compliance.
+- I updated Jira subtask progress, maintained traceability between Jira stories and GitHub pull requests, and resolved merge conflicts across feature branches (`feat/scrum-341-notifications-deadlines-interviews`, `refactor/SCRUM-340-recruiter-dashboard`, and `main`).
+- I compiled and maintained my individual Sprint 4 AI Usage Logs with prompts, validation evidence, and reflections, and prepared my personal Sprint 4 PDF report in my AI_Log subdirectory.
+- I prepared and verified my implemented features for the Sprint 4 demonstration and contributed to the Sprint 4 Contribution Log ([SCRUM-396](https://soen341.atlassian.net/jira/browse/SCRUM-396) under [SCRUM-348](https://soen341.atlassian.net/jira/browse/SCRUM-348)) and final deliverables.
+
+**Capacity:**
+- Worked for 20h/week.
+
