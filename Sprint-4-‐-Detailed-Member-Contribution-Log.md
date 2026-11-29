@@ -1,1 +1,66 @@
-[]
+# Team Member: Nazila Hoche Abdi
+
+**Tasks Completed:**
+
+- **Job Search and Listings Improvements (SCRUM-365, parent SCRUM-338):** Improved job search and the Find Jobs page. Moved the search logic into a new `jobSearch.js` query builder that hides archived and expired postings, searches keywords across title, company, description and requirements, and filters by location and category. Secured the search against NoSQL and regular expression injection by accepting only text values, escaping special characters and limiting input length. On the Find Jobs page, added an "Apply by" deadline on job cards, a category list built from existing postings, separate empty states for "no results" and "no open jobs" with a Clear filters button, and accessible labels on the search fields.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-365
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-338
+  - **PR #73:** https://github.com/Hinduino/CareerConnect/pull/73
+
+- **Unit and Integration Tests for Job Search (SCRUM-366, parent SCRUM-338):** Added 68 tests: 27 server unit tests for the query builder, 27 server integration tests for the job search API (17 of which failed on the old code, confirming the bugs were fixed) and 14 client tests for the Find Jobs page. Converted the known-bug test for expired postings appearing in Find Jobs into a regular passing test. Raised `JobList.jsx` coverage from 0% to 97.6%. Total tests went from 666 to 734, all passing with ESLint clean.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-366
+  - **PR #73:** https://github.com/Hinduino/CareerConnect/pull/73
+
+- **SonarQube Fixes for Job Search (SCRUM-368, parent SCRUM-338):** Fixed the SonarCloud Reliability C rating on PR #73 by handling an unhandled promise when loading jobs, and replaced nested ternaries and conditional renders flagged by SonarCloud. The quality gate passed and PR #73 was merged.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-368
+  - **PR #73:** https://github.com/Hinduino/CareerConnect/pull/73
+
+- **Unit and Integration Tests for Notifications and Reminders (SCRUM-373, parent SCRUM-341):** Wrote tests for the notification, interview invitation and deadline reminder features in PR #71. Added 38 server integration tests covering the interview date in invitations, a failed notification never blocking applying, status updates, declining, withdrawing or job creation, duplicate handling (a double click sends one notification, while Interview to Offered to Interview sends three), deadline reminders for applicants, saved-job seekers and other job seekers at 7, 3 and 1 days only, interview reminders, due date validation, and notification permissions. Added client tests for the due date field (`JobPostingForm.test.jsx`, `dateUtils.test.js`, and new tests in `RecruiterPostings.test.jsx`). Found and fixed a bug where due dates displayed one day early for users in Montreal. Raised coverage on `notificationQueries.js` from 88% to 97%, `applicationReminderService.js` from 96.9% to 98.4%, and `JobPostingForm.jsx` from 0% to 100%, with `jobRoutes.js` and `notificationRoutes.js` at 100%. Server 665 tests and client 285 tests passing.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-373
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-341
+  - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
+
+- **SonarQube Fixes for Notification Code (SCRUM-375, parent SCRUM-341):** Checked all notification code in PR #71 against SonarCloud rules and fixed the 4 remaining maintainability issues in `NotificationBell.jsx` and `RecruiterDashboard.jsx` (nested ternaries and functions nested too deeply), with no change in behaviour.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-375
+  - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
+
+- **Merge Conflict Resolution (SCRUM-338 and SCRUM-341):** After PR #73 was merged, PR #71 conflicted with main in `jobRoutes.js`. Merged main into the PR #71 branch, kept both the new job search and the due date changes, and updated the affected unit test. All checks passed after the merge.
+  - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
+
+- **Sprint 4 Contribution Documentation ([SCRUM-XXX]):** Prepared the individual contribution log documenting development, testing, peer reviews, and supporting evidence.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-XXX]
+
+- **Sprint 4 AI Usage Documentation ([SCRUM-XXX]):** Worked on the individual AI usage log covering AI-assisted development, test writing, debugging, and validation activities.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-XXX]
+## 2. Testing & Validation
+
+- **Testing Implementation of Job Search and Listings (SCRUM-367, parent SCRUM-338):** Manually tested keyword, location and category search, combined filters, empty states, Clear filters, expired postings hidden from Find Jobs, and the "Apply by" deadline on job cards. The last two were completed after the due date field was added in PR #71. Final result: 6/6 passed.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-367
+  - **PR #73:** https://github.com/Hinduino/CareerConnect/pull/73
+
+- **Testing Implementation of Notifications and Reminders (SCRUM-374, parent SCRUM-341):** Manually tested 13 scenarios across job seeker and recruiter accounts: notifications for applying, status updates, interview invitations with a date, offers, declined offers and withdrawals; the due date field in create and edit; deadline reminders on job creation, for saved jobs and for applicants; the "Apply by" date; expired postings hidden; and marking notifications as read. All 13 passed. 
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-374
+  - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
+
+## 3. Peer Reviews Completed
+
+**Peer Review & Collaboration:**
+
+* I reviewed [SCRUM-337](https://soen341.atlassian.net/jira/browse/SCRUM-337) – User Authentication and Profile Management via subtask [SCRUM-346](https://soen341.atlassian.net/jira/browse/SCRUM-346) (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/68), verifying the refactored authentication, profile and resume code, the new recruiter view of applicant profiles, and the SonarQube fixes for NoSQL injection, floating promises and regular expression backtracking.
+* I reviewed [SCRUM-342](https://soen341.atlassian.net/jira/browse/SCRUM-342) – AI-Enhanced Features via subtask [SCRUM-364](https://soen341.atlassian.net/jira/browse/SCRUM-364) (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/70), verifying the refactored AI resume feedback, job recommendation and chatbot code, the NoSQL injection fix in the chat service, and the increased client and server test coverage.
+* I reviewed [SCRUM-340](https://soen341.atlassian.net/jira/browse/SCRUM-340) – Recruiter Dashboard and Job Posting Management via subtask [SCRUM-386](https://soen341.atlassian.net/jira/browse/SCRUM-386) (DEV - Review 2) (PR: https://github.com/Hinduino/CareerConnect/pull/69), verifying the modularized recruiter posting queries, the new date filter for applications, and the expanded unit tests.
+* I reviewed [SCRUM-339](https://soen341.atlassian.net/jira/browse/SCRUM-339) – Job Application Submission and Tracking via subtask [SCRUM-395](https://soen341.atlassian.net/jira/browse/SCRUM-395) (DEV - EXTRA Reviewer) (PR: https://github.com/Hinduino/CareerConnect/pull/72), verifying the refactored application submission and tracking code and its regression tests, and identifying the cause of the SonarCloud Security E failure (a NoSQL injection risk in `cancelApplication`) with the fix (`$eq` with `String()` on the IDs) and the matching test updates.
+* I collaborated with Kavya Patel on [SCRUM-341](https://soen341.atlassian.net/jira/browse/SCRUM-341) – Notifications and Analytics (PR: https://github.com/Hinduino/CareerConnect/pull/71), merging main into her branch to resolve the conflict with my job search changes from [SCRUM-338](https://soen341.atlassian.net/jira/browse/SCRUM-338) (PR: https://github.com/Hinduino/CareerConnect/pull/73), and adding the tests and SonarQube fixes for her notification code.
+
+**Meetings & Administration:**
+
+- Participated in team meetings and planned the subtasks for SCRUM-338 and SCRUM-341 following the Sprint 4 guidelines.
+- Coordinated the merge order of PR #71 and PR #73 and resolved the conflict between them.
+- Informed the team that after PR #70 the server reads `server/.env` instead of the root `.env`.
+- Updated Jira task statuses and documented testing results, findings and review comments.
+- Prepared test accounts, test data and screenshots supporting the Sprint 4 deliverables.
+- Worked on individual contribution and AI usage logs.
+
+## Capacity
+
+- **[20] hours/week.**
