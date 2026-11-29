@@ -1,6 +1,6 @@
 # Team Member: Nazila Hoche Abdi
 
-**Tasks Completed:**
+## 1. Tasks Completed:**
 
 - **Job Search and Listings Improvements (SCRUM-365, parent SCRUM-338):** Improved job search and the Find Jobs page. Moved the search logic into a new `jobSearch.js` query builder that hides archived and expired postings, searches keywords across title, company, description and requirements, and filters by location and category. Secured the search against NoSQL and regular expression injection by accepting only text values, escaping special characters and limiting input length. On the Find Jobs page, added an "Apply by" deadline on job cards, a category list built from existing postings, separate empty states for "no results" and "no open jobs" with a Clear filters button, and accessible labels on the search fields.
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-365
@@ -27,11 +27,12 @@
 - **Merge Conflict Resolution (SCRUM-338 and SCRUM-341):** After PR #73 was merged, PR #71 conflicted with main in `jobRoutes.js`. Merged main into the PR #71 branch, kept both the new job search and the due date changes, and updated the affected unit test. All checks passed after the merge.
   - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
 
-- **Sprint 4 Contribution Documentation ([SCRUM-XXX]):** Prepared the individual contribution log documenting development, testing, peer reviews, and supporting evidence.
-  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-XXX]
+- **Sprint 4 Contribution Documentation ([SCRUM-398]):** Prepared the individual contribution log documenting development, testing, peer reviews, and supporting evidence.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-398]
 
-- **Sprint 4 AI Usage Documentation ([SCRUM-XXX]):** Worked on the individual AI usage log covering AI-assisted development, test writing, debugging, and validation activities.
-  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-XXX]
+- **Sprint 4 AI Usage Documentation ([SCRUM-401]):** Worked on the individual AI usage log covering AI-assisted development, test writing, debugging, and validation activities.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/[SCRUM-401]
+
 ## 2. Testing & Validation
 
 - **Testing Implementation of Job Search and Listings (SCRUM-367, parent SCRUM-338):** Manually tested keyword, location and category search, combined filters, empty states, Clear filters, expired postings hidden from Find Jobs, and the "Apply by" deadline on job cards. The last two were completed after the due date field was added in PR #71. Final result: 6/6 passed.
@@ -42,9 +43,7 @@
   - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-374
   - **PR #71:** https://github.com/Hinduino/CareerConnect/pull/71
 
-## 3. Peer Reviews Completed
-
-**Peer Review & Collaboration:**
+## 3. Peer Reviews & Collaboration
 
 * I reviewed [SCRUM-337](https://soen341.atlassian.net/jira/browse/SCRUM-337) – User Authentication and Profile Management via subtask [SCRUM-346](https://soen341.atlassian.net/jira/browse/SCRUM-346) (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/68), verifying the refactored authentication, profile and resume code, the new recruiter view of applicant profiles, and the SonarQube fixes for NoSQL injection, floating promises and regular expression backtracking.
 * I reviewed [SCRUM-342](https://soen341.atlassian.net/jira/browse/SCRUM-342) – AI-Enhanced Features via subtask [SCRUM-364](https://soen341.atlassian.net/jira/browse/SCRUM-364) (DEV - REVIEW 2) (PR: https://github.com/Hinduino/CareerConnect/pull/70), verifying the refactored AI resume feedback, job recommendation and chatbot code, the NoSQL injection fix in the chat service, and the increased client and server test coverage.
@@ -63,4 +62,4 @@
 
 ## Capacity
 
-- **[20] hours/week.**
+- **20 hours/week.**
