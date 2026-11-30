@@ -154,3 +154,76 @@
 ## Capacity
 
 * 21 hours per week.
+
+
+# Team Member: Hind Houfaidi
+
+## 1. Tasks Completed
+
+- **Job Application Submission and Tracking (SCRUM-339):** Completed frontend and backend refactoring (SCRUM-379) of application submission, resume selection, cancellation, status tracking, and application history. Improved maintainability, error handling, input validation, authorization, and frontend/backend consistency. Corrected application history retrieval, improved asynchronous API handling, and strengthened duplicate application prevention. Resolved two blocker-level NoSQL injection vulnerabilities in `applicationqueries.js` through strict MongoDB ObjectId validation.
+  - **Jira:** [[SCRUM-339]https://soen341.atlassian.net/browse/SCRUM-339
+  - **Jira:** [[SCRUM-379]https://soen341.atlassian.net/jira/browse/SCRUM-379
+  - **PR #72:** https://github.com/Hinduino/CareerConnect/pull/72
+
+- **SonarQube Account Creation (SCRUM-357):** Completed SCRUM-359 by creating a SonarQube account to support continuous code quality inspection, security analysis, and test coverage monitoring.
+  - **Jira:** https://soen341.atlassian.net/jira/browse/SCRUM-359 [Parent[SCRUM-357]]
+
+- **Sprint 4 Contribution Documentation (SCRUM-348):** Coordinated contribution log preparation and documented individual development, testing, security improvements, and peer reviews.
+  - **Jira:** [[SCRUM-348]https://soen341.atlassian.net/browse/SCRUM-348
+
+- **Sprint 4 Submission (SCRUM-336):** Responsible for coordinating the final sprint submission, reviewing deliverables, and ensuring submission requirements are satisfied.
+  - **Jira:** [[SCRUM-336] https://soen341.atlassian.net/browse/SCRUM-336
+
+## 2. Testing & Validation
+
+- **Job Application Unit and Integration Testing (SCRUM-392):** Added 50 automated tests covering application submission, cancellation, resume association, status tracking, invalid inputs, unauthorized access, duplicate applications, and error handling.
+  - **Test results:** 716/716 passed (233 frontend and 483 backend).
+  - **Frontend coverage:** Statements 77.37%, branches 66.72%, functions 75.70%, lines 77.77%.
+  - **Backend coverage:** Statements 90.36%, branches 84.04%, functions 97.14%, lines 90.26%.
+  - **Application-specific coverage:** `applicationqueries.js` 100% across all metrics; line coverage of `applicationRoutes.js` 93.46%, `JobDetail.jsx` 92.76%, and `ApplicationHistory.jsx` 97.87%.
+  - **ESLint:** Passed on both frontend and backend.
+  - **Jira:** [[SCRUM-392] https://soen341.atlassian.net/jira/browse/SCRUM-392
+  - **PR #72:** https://github.com/Hinduino/CareerConnect/pull/72
+
+- **Functional, Acceptance, and Regression Testing (SCRUM-380):** Validated application submission, resume selection and downloading, duplicate prevention, cancellation, reapplication, application history, status updates, and offer decline using job seeker and recruiter accounts. All 14 manual testing scenarios passed.
+  - **Jira:** [[SCRUM-380] https://soen341.atlassian.net/jira/browse/SCRUM-380
+  - **PR #72:** https://github.com/Hinduino/CareerConnect/pull/72
+
+- **SonarQube Security and Code Quality Validation (SCRUM-339):** Resolved two blocker-level NoSQL injection vulnerabilities. Verified a passing Quality Gate with zero new issues, security hotspots, and code duplication at the last confirmed analysis. Added targeted tests to improve new-code coverage.
+  - **Jira:** [[SCRUM-339] https://soen341.atlassian.net/browse/SCRUM-339
+  - **PR #72:** https://github.com/Hinduino/CareerConnect/pull/72
+
+## 3. Peer Reviews Completed
+
+- **SonarQube Integration (SCRUM-347):** Completed DEV Review 1 (SCRUM-361), reviewing SonarQube integration into the GitHub Actions CI/CD pipeline and automated code quality validation.
+  - **Jira:** [[SCRUM-361] https://soen341.atlassian.net/jira/browse/SCRUM-361
+  - **PR #66:** https://github.com/Hinduino/CareerConnect/pull/66
+
+- **Fix Resume for Recruiter (SCRUM-350):** Completed DEV Review 2 (SCRUM-355), reviewing recruiter resume UI corrections, database cleanup, and access restrictions.
+  - **Jira:** [[SCRUM-355] https://soen341.atlassian.net/jira/browse/SCRUM-355
+  - **PR #67:** https://github.com/Hinduino/CareerConnect/pull/67
+
+- **AI-Enhanced Features (SCRUM-342):** Completed DEV Review 1 (SCRUM-363), reviewing AI resume feedback, job matching, and chatbot refactoring. Assisted in addressing three SonarQube log injection vulnerabilities in `aiResponseUtils.js` and `chatService.js`.
+  - **Jira:** [[SCRUM-363] https://soen341.atlassian.net/jira/browse/SCRUM-363
+  - **PR #70:** https://github.com/Hinduino/CareerConnect/pull/70
+
+- **Recruiter Dashboard and Job Posting Management (SCRUM-340):** Completed DEV Review 1 (SCRUM-385), reviewing refactoring, application filtering, automated testing, and SonarQube results. Provided technical feedback regarding Vite environment variables and API URL configuration.
+  - **Jira:** [[SCRUM-385] https://soen341.atlassian.net/browse/SCRUM-385
+  - **PR #69:** https://github.com/Hinduino/CareerConnect/pull/69
+
+- **Job Search and Listings (SCRUM-338):** Completed DEV Review 2 (SCRUM-370), reviewing seven modified frontend and backend files covering expired job filtering, dynamic categories, keyword search, input sanitization, error handling, and automated tests.
+  - **Jira:** [[SCRUM-370] https://soen341.atlassian.net/jira/browse/SCRUM-370
+  - **PR #73:** https://github.com/Hinduino/CareerConnect/pull/73
+
+**Meetings & Administration:**
+
+- Participated in team meetings and coordinated Sprint 4 development, testing, and integration activities.
+- Updated Jira task statuses, acceptance criteria, and testing requirements.
+- Coordinated GitHub pull request reviews and communicated testing results and technical findings.
+- Assisted teammates in resolving SonarQube security vulnerabilities and code quality issues.
+- Prepared testing evidence, coverage reports, and individual contribution and AI usage documentation.
+- Coordinated final sprint documentation and submission preparation (SCRUM-348 and SCRUM-336).
+
+## Capacity
+
+- **23 hours/week.**
