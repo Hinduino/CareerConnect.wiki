@@ -119,3 +119,38 @@
 ## Capacity:
 - Worked for 20h/week.
 
+# Team Member: Thanh Samdara Thach
+
+## Tasks Completed
+
+* [SCRUM-357](https://soen341.atlassian.net/jira/browse/SCRUM-357) – Create SonarQube Account: Created and configured the SonarQube Cloud account to enable continuous code quality analysis for the project.
+
+* [SCRUM-347](https://soen341.atlassian.net/jira/browse/SCRUM-347) – Integrate SonarQube for Continuous Code Quality Inspection: Integrated SonarQube into the CI/CD pipeline to automatically detect bugs, code smells, security vulnerabilities, and monitor code coverage and quality gates across branches. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/68)
+
+* [SCRUM-337](https://soen341.atlassian.net/jira/browse/SCRUM-337) – User Authentication and Profile Management: Refactored authentication, profile, and resume management functionalities to improve security, maintainability, and reusability. Implemented the missing feature allowing recruiters to view applicants' professional profiles directly from their applications. Added unit and integration tests and addressed SonarQube coverage issues. 1. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/68) 2. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/74)
+
+## Peer Review & Collaboration
+
+* [SCRUM-350](https://soen341.atlassian.net/jira/browse/SCRUM-350) – Fix Resume for Recruiter: Reviewed the removal of resume management functionalities for recruiters and verified the corresponding frontend and backend access restrictions. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/67)
+
+* [SCRUM-338](https://soen341.atlassian.net/jira/browse/SCRUM-338) – Job Search and Listings: Reviewed improvements to job search, keyword and location filtering, input validation, job listings, and automated testing. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/73)
+
+* [SCRUM-341](https://soen341.atlassian.net/browse/SCRUM-341) – Notifications and Analytics: Reviewed notification functionalities, including application status updates, interview invitations, deadline reminders, and frontend/backend integration. [PR LINK](https://github.com/Hinduino/CareerConnect/pull/71)
+
+* Collaborated with team members to identify bugs, address code quality issues, improve test coverage, and ensure compatibility between existing functionalities.
+
+## Meetings & Administration
+
+* Served as Scrum Master, overseeing sprint planning, task distribution, and development progress.
+
+* Backend, Frontend, DevOps, QA
+
+* Attended team meetings and participated in discussions regarding Sprint 4 deliverables, refactoring, automated testing, and SonarQube quality requirements.
+
+* Maintained the Jira board and GitHub issues by tracking assignments, reviewing completed stories, and updating task statuses.
+
+* Supported quality assurance through functional testing, peer reviews, continuous code inspection, and CI/CD improvements.
+
+## Capacity
+
+* 21 hours per week.
