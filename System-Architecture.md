@@ -1,5 +1,3 @@
-# System Architecture — CareerConnect
-
 ## 1. High-Level Architecture
 CareerConnect follows a modular **three-tier client–server architecture** with an external Generative AI integration and automated CI/CD quality gates:
 
