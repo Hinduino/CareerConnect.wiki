@@ -4,7 +4,6 @@
 
 * Hind Houfaidi 
 * Kavya Patel 
-* Samuel charchar 
 * Nazila Hoche Abdi 
 * Thanh Samdara Thach 
 * Johnny Quach
