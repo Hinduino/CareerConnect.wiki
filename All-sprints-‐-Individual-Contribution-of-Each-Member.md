@@ -1,4 +1,4 @@
-### Hind Houfaidi - GitHub Responsible, Fullstack Developer (Backend, Frontend), Testing
+### Hind Houfaidi - Project coordination, GitHub Repository Management, Fullstack Developer (Backend, Frontend), QA/ Testing, Code Reviews, Code Quality
 
 ### Nazila Hoche Abdi – Secretary (Meeting minutes and communicator), QA / Testing, Backend, Database
 
