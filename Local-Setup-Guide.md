@@ -19,7 +19,7 @@ Open **Terminal 1** and run the following commands to clone the project and crea
 
 ```bash
 # 1. Clone the repository
-git clone (https://github.com/Hinduino/CareerConnect.git)
+git clone https://github.com/Hinduino/CareerConnect.git
 
 # 2. Navigate into the project root directory
 cd CareerConnect
